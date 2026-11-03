@@ -1108,3 +1108,16 @@ html[data-theme='light'] .faq-item {
 html[data-theme='light'] .cta-band {
   box-shadow: 0 24px 50px rgba(255, 184, 0, 0.28);
 }
+
+/* Brand logo (wordmark) — dark variant on dark theme, light variant on light theme */
+.brand-logo {
+  display: block;
+  height: 40px;
+  width: auto;
+}
+.brand-logo-light { display: none; }
+html[data-theme='light'] .brand-logo-dark { display: none; }
+html[data-theme='light'] .brand-logo-light { display: block; }
+@media (max-width: 640px) {
+  .brand-logo { height: 32px; }
+}
