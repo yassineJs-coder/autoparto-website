@@ -1,13 +1,10 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="dark">
+<html lang="fr" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Politique de confidentialité — AutoPartout</title>
-    <meta
-      name="description"
-      content="Politique de confidentialité d'AutoPartout : données collectées, utilisation, conservation et suppression du compte."
-    />
+    <meta name="description" content="Politique de confidentialité d'AutoPartout : données collectées, utilisation, conservation et suppression du compte." />
     <link rel="canonical" href="https://autopartout.ma/privacy/" />
     <link rel="icon" href="../favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
@@ -19,7 +16,8 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../styles.css?v=11" />
+    <link rel="stylesheet" href="../styles.css?v=12" />
+    <script src="../theme.js?v=1"></script>
   </head>
   <body>
     <header class="nav">
@@ -28,201 +26,185 @@
           <img class="brand-logo brand-logo-dark" src="../assets/logo-dark.png" width="480" height="149" alt="AutoPartout" />
           <img class="brand-logo brand-logo-light" src="../assets/logo-light.png" width="480" height="149" alt="AutoPartout" />
         </a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Thème">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z" />
+          </svg>
+        </button>
       </div>
     </header>
 
     <main class="wrap legal">
-      <section class="lang-block" lang="fr">
+      <section class="lang-block" id="fr" lang="fr">
         <p class="eyebrow">AutoPartout</p>
+        <nav class="lang-jump"><a href="#fr">Français</a> · <a href="#en">English</a> · <a href="#ar" lang="ar">العربية</a></nav>
         <h1>Politique de confidentialité</h1>
-        <p>Dernière mise à jour : 8 octobre 2026.</p>
-        <p>
-          AutoPartout est une application qui met en relation des acheteurs et des magasins
-          de pièces auto au Maroc. Cette page explique quelles données nous collectons,
-          pourquoi, et comment demander leur suppression.
-        </p>
-        <p>
-          Contact : <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>.
-          Pays : Maroc.
-        </p>
-
+        <p>Dernière mise à jour : 1er décembre 2026.</p>
+        <p>AutoPartout est une application qui met en relation des acheteurs et des vendeurs de pièces auto au Maroc. Cette page explique quelles données nous collectons, pourquoi, et comment demander leur suppression.</p>
+        <p>AutoPartout est un service exploité par Yassine Rassy, auto-entrepreneur au Maroc. ICE : <span dir="ltr">002681890000052</span>. Voir les <a href="../mentions-legales/">mentions légales</a>.</p>
+        <p>Responsable du traitement : Yassine Rassy. Contact : <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>.</p>
         <h2>Compte</h2>
-        <p>
-          La connexion se fait avec Google. Nous recevons votre nom, votre adresse email
-          et un identifiant de compte. Vous pouvez ajouter un numéro de téléphone et une
-          photo de profil.
-        </p>
-
-        <h2>Magasin</h2>
-        <p>
-          Si vous êtes un magasin, nous enregistrons le nom du magasin, l’adresse que vous
-          saisissez (ville ou quartier), et les coordonnées de ce lieu pour l’afficher aux
-          acheteurs. Ce n’est pas la position GPS en direct de votre téléphone.
-        </p>
-
-        <h2>Demandes, offres et photos</h2>
-        <p>
-          Les acheteurs publient des demandes de pièces, avec description et photos.
-          Les magasins envoient des offres, avec prix, photos et lieu. Ces contenus sont
-          visibles par les autres utilisateurs concernés.
-        </p>
-
+        <p>La connexion se fait avec Google. Nous recevons votre nom, votre adresse e-mail, votre photo Google et un identifiant de compte. Vous pouvez modifier votre nom et votre photo, et ajouter votre ville et un numéro de téléphone (facultatif). Votre numéro et votre e-mail ne sont pas affichés aux autres utilisateurs.</p>
+        <h2>Boutique</h2>
+        <p>Si vous êtes vendeur, nous enregistrons le nom, la photo, la ville, l'adresse, les types de véhicules et les marques de votre boutique. Les acheteurs voient le nom, la photo, la ville, le quartier, les spécialités et les avis. Des coordonnées de ce lieu peuvent être enregistrées. Ce n'est pas la position GPS en direct de votre téléphone.</p>
+        <h2>Demandes, offres, photos et avis</h2>
+        <p>Les acheteurs publient des demandes de pièces, avec description, véhicule, ville et photos. Les vendeurs envoient des offres, avec prix, photos et livraison. Ces contenus sont visibles par les autres utilisateurs concernés. Les avis sur une boutique affichent le prénom de l'acheteur.</p>
         <h2>Messages</h2>
-        <p>
-          Le chat est lié à une offre. Les messages sont stockés pour que l’acheteur et
-          le magasin puissent conclure. Ils ne sont pas publics pour tout le monde.
-        </p>
-
-        <h2>Portefeuille</h2>
-        <p>
-          Le portefeuille sert aux magasins. Le rechargement se fait par virement bancaire.
-          Nous enregistrons le montant, la référence du virement et l’historique du solde.
-          Nous ne stockons pas de numéro de carte bancaire. Après le virement, le magasin
-          peut nous envoyer une capture d’écran par email pour confirmer le paiement.
-        </p>
-
+        <p>Le chat est lié à une offre. Les messages sont stockés pour que l'acheteur et le vendeur puissent conclure. Ils ne sont pas publics. Les messages envoyés au support sont conservés avec votre e-mail pour vous répondre.</p>
+        <h2>Portefeuille et remboursement</h2>
+        <p>Le portefeuille sert aux vendeurs. Nous enregistrons le montant, la référence, la preuve de virement que vous envoyez et l'historique du solde. Nous ne stockons ni numéro complet de carte bancaire ni code de sécurité. Si vous choisissez d'envoyer la preuve par WhatsApp, WhatsApp la traite selon ses propres règles.</p>
+        <p>Pour rembourser des crédits achetés non utilisés, nous demandons votre nom, votre e-mail, votre RIB et le nom du titulaire du compte. Ces informations servent uniquement au remboursement.</p>
         <h2>Notifications</h2>
-        <p>
-          Si vous acceptez les notifications, nous gardons un jeton de notification de
-          votre téléphone pour vous prévenir d’un message, d’une offre ou d’une demande.
-        </p>
-
+        <p>Si vous acceptez les notifications, nous gardons un jeton de notification de votre téléphone pour vous prévenir d'un message, d'une offre ou d'une demande.</p>
+        <h2>Consentement</h2>
+        <p>Nous enregistrons la version des conditions que vous acceptez et la date d'acceptation.</p>
         <h2>Ce que nous ne faisons pas</h2>
         <ul>
           <li>Nous ne vendons pas vos données.</li>
-          <li>Nous n’affichons pas de publicité et nous n’utilisons pas de suivi publicitaire.</li>
-          <li>Nous n’envoyons pas de SMS marketing.</li>
+          <li>Nous n'affichons pas de publicité et nous n'utilisons pas de suivi publicitaire.</li>
+          <li>Nous n'envoyons pas de SMS marketing.</li>
           <li>Nous ne lisons pas vos contacts, votre calendrier, ni votre position GPS en direct.</li>
         </ul>
-
         <h2>Prestataires</h2>
-        <p>
-          Google gère la connexion. Nos serveurs (Convex) stockent le compte, les demandes,
-          les offres, les photos et les messages. Les notifications passent par le service
-          de notifications du téléphone. Ces prestataires traitent les données pour faire
-          fonctionner AutoPartout, pas pour leur propre publicité.
-        </p>
-
+        <ul>
+          <li>Google et Clerk : connexion au compte.</li>
+          <li>Convex : compte, demandes, offres, messages et portefeuille.</li>
+          <li>Cloudinary : photos et preuves de virement.</li>
+          <li>Expo, Google et Apple : envoi des notifications.</li>
+          <li>Vercel : outil interne de gestion et formulaire de remboursement.</li>
+          <li>Resend : e-mails liés au remboursement.</li>
+        </ul>
+        <p>Ces prestataires traitent les données pour faire fonctionner AutoPartout. Leurs serveurs peuvent se trouver hors du Maroc.</p>
         <h2>Conservation</h2>
-        <p>
-          Le profil, le téléphone, les photos, les demandes, les offres et le chat sont
-          supprimés dans les 30 jours après une demande de suppression de compte.
-          Les opérations du portefeuille et les références de virement peuvent être
-          conservées jusqu’à 10 ans si la loi ou la comptabilité l’exige.
-        </p>
-
+        <ul>
+          <li>Profil, téléphone, photos, demandes, offres et chat : supprimés dans les 30 jours après une demande de suppression de compte.</li>
+          <li>Photos des demandes terminées ou annulées : supprimées après environ 90 jours.</li>
+          <li>RIB et e-mail de remboursement : gardés jusqu'au remboursement ou au refus définitif, puis 12 mois. Le dossier de remboursement, sans ces informations, est gardé de 5 à 10 ans.</li>
+          <li>Opérations du portefeuille et références de virement : jusqu'à 10 ans si la loi ou la comptabilité l'exige.</li>
+          <li>Preuve de votre accord aux conditions : 10 ans.</li>
+        </ul>
+        <h2>Vos droits</h2>
+        <p>Vous pouvez demander l'accès, la rectification ou la suppression de vos données, ou vous opposer à leur traitement, en écrivant à <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>. Vous pouvez aussi saisir la CNDP (loi 09-08).</p>
         <h2>Suppression du compte</h2>
-        <p>
-          Écrivez à
-          <a href="mailto:support@autopartout.ma?subject=Delete%20my%20AutoPartout%20account">support@autopartout.ma</a>
-          depuis l’adresse Google utilisée dans l’application, avec l’objet
-          « Delete my AutoPartout account ». Les étapes sont aussi sur
-          <a href="../delete-account/">la page de suppression du compte</a>.
-        </p>
-
+        <p>Dans l'application : Compte, puis Confidentialité et sécurité, puis Supprimer mon compte. Vous pouvez aussi écrire à <a href="mailto:support@autopartout.ma?subject=Delete%20my%20AutoPartout%20account">support@autopartout.ma</a> depuis l'adresse Google utilisée dans l'application. Les étapes sont sur <a href="../delete-account/">la page de suppression du compte</a>.</p>
         <h2>Sécurité</h2>
-        <p>Les données circulent chiffrées entre l’application et nos serveurs (HTTPS).</p>
+        <p>Les données circulent chiffrées entre l'application et nos serveurs (HTTPS).</p>
       </section>
 
-      <section class="lang-block" lang="en">
-        <h2>Privacy policy</h2>
-        <p>Last updated: 8 October 2026.</p>
-        <p>
-          AutoPartout connects buyers and auto-parts stores in Morocco. This page describes
-          the data we collect, why we collect it, and how to ask for deletion.
-          Contact: <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>.
-        </p>
-        <p>
-          Sign-in uses Google. We receive your name, email address, and an account id.
-          You can add a phone number and a profile photo.
-        </p>
-        <p>
-          Stores save a store name, the city or neighborhood they type, and the coordinates
-          of that place so buyers can see it. We do not collect live GPS from the phone.
-        </p>
-        <p>
-          Buyers post part requests with descriptions and photos. Stores send offers with
-          a price, photos, and a place. Chat on an offer is stored for the buyer and that
-          store. It is not public to everyone.
-        </p>
-        <p>
-          Store wallets are topped up by bank transfer. We store the amount, the transfer
-          reference, and the balance history. We do not store card numbers. A store may
-          email us a screenshot to confirm the transfer.
-        </p>
-        <p>
-          If you allow notifications, we store a push token to alert you about messages,
-          offers, and requests.
-        </p>
-        <p>
-          We do not sell data, show ads, send marketing SMS, or read your contacts,
-          calendar, or live location. Google handles sign-in. Our servers store the
-          account, listings, photos, and messages. Phone notification services deliver alerts.
-        </p>
-        <p>
-          Profile, phone, photos, requests, offers, and chat are deleted within 30 days of
-          an account-deletion request. Wallet transactions and transfer references may be
-          kept for up to 10 years when the law or accounting rules require it.
-        </p>
-        <p>
-          To delete your account, email
-          <a href="mailto:support@autopartout.ma?subject=Delete%20my%20AutoPartout%20account">support@autopartout.ma</a>
-          from the Google address you use in the app. See
-          <a href="../delete-account/">the account deletion page</a>.
-          Data is encrypted in transit over HTTPS.
-        </p>
+      <section class="lang-block" id="en" lang="en">
+        <h2 class="lang-title">Privacy policy</h2>
+        <p>Last updated: 1 December 2026.</p>
+        <p>AutoPartout connects buyers and sellers of vehicle parts in Morocco. This page describes the data we collect, why we collect it, and how to ask for deletion.</p>
+        <p>AutoPartout is operated by Yassine Rassy, a self-employed entrepreneur (auto-entrepreneur) in Morocco. ICE: <span dir="ltr">002681890000052</span>. See the <a href="../mentions-legales/#en">legal notice</a>.</p>
+        <p>Data controller: Yassine Rassy. Contact: <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>.</p>
+        <h3>Account</h3>
+        <p>Sign-in uses Google. We receive your name, email address, Google photo, and an account id. You can change your name and photo, and add your city and an optional phone number. Your phone number and email are not shown to other users.</p>
+        <h3>Store</h3>
+        <p>For sellers, we save the name, photo, city, address, vehicle types, and brands of the store. Buyers see the name, photo, city, district, specialties, and reviews. Coordinates of that place may be saved. This is not the live GPS position of your phone.</p>
+        <h3>Requests, offers, photos, and reviews</h3>
+        <p>Buyers post part requests with a description, vehicle, city, and photos. Sellers send offers with a price, photos, and delivery. This content is visible to the other users concerned. Store reviews show the buyer's first name.</p>
+        <h3>Messages</h3>
+        <p>Chat belongs to an offer. Messages are stored so the buyer and the seller can agree. They are not public. Messages sent to support are kept with your email so we can answer.</p>
+        <h3>Wallet and refunds</h3>
+        <p>The wallet is for sellers. We save the amount, the reference, the transfer proof you send, and the balance history. We do not store full card numbers or security codes. If you choose to send the proof by WhatsApp, WhatsApp processes it under its own rules.</p>
+        <p>To refund unused purchased credit, we ask for your name, email, bank account number (RIB), and the account holder name. We use them only for the refund.</p>
+        <h3>Notifications</h3>
+        <p>If you allow notifications, we keep a push token to alert you about messages, offers, and requests.</p>
+        <h3>Consent</h3>
+        <p>We record the version of the terms you accept and the date.</p>
+        <h3>What we do not do</h3>
+        <ul>
+          <li>We do not sell your data.</li>
+          <li>We show no ads and use no advertising tracking.</li>
+          <li>We send no marketing SMS.</li>
+          <li>We do not read your contacts, calendar, or live GPS location.</li>
+        </ul>
+        <h3>Providers</h3>
+        <ul>
+          <li>Google and Clerk: sign-in.</li>
+          <li>Convex: account, requests, offers, messages, and wallet.</li>
+          <li>Cloudinary: photos and transfer proofs.</li>
+          <li>Expo, Google, and Apple: notification delivery.</li>
+          <li>Vercel: internal management tool and refund form.</li>
+          <li>Resend: refund emails.</li>
+        </ul>
+        <p>These providers process data to run AutoPartout. Their servers may be outside Morocco.</p>
+        <h3>Retention</h3>
+        <ul>
+          <li>Profile, phone, photos, requests, offers, and chat: deleted within 30 days of an account-deletion request.</li>
+          <li>Photos of completed or cancelled requests: deleted after about 90 days.</li>
+          <li>Refund RIB and email: kept until the refund or final refusal, then 12 months. The refund record, without them, is kept for 5 to 10 years.</li>
+          <li>Wallet transactions and transfer references: up to 10 years when the law or accounting rules require it.</li>
+          <li>Proof that you accepted the terms: 10 years.</li>
+        </ul>
+        <h3>Your rights</h3>
+        <p>You can ask to access, correct, or delete your data, or object to its processing, by writing to <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>. You can also contact the CNDP (Moroccan law 09-08).</p>
+        <h3>Account deletion</h3>
+        <p>In the app: Account, then Privacy and security, then Delete my account. You can also email <a href="mailto:support@autopartout.ma?subject=Delete%20my%20AutoPartout%20account">support@autopartout.ma</a> from the Google address you use in the app. See <a href="../delete-account/">the account deletion page</a>.</p>
+        <h3>Security</h3>
+        <p>Data is encrypted in transit over HTTPS.</p>
       </section>
 
-      <section class="lang-block" lang="ar" dir="rtl">
-        <h2>سياسة الخصوصية</h2>
-        <p>آخر تحديث: 8 أكتوبر 2026.</p>
-        <p>
-          AutoPartout كيربط المشترين بمحلات قطع الغيار في المغرب. هاد الصفحة كتشرح
-          شنو كنجمعو، علاش، وكيفاش تطلب المسح.
-          التواصل: <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>.
-        </p>
-        <p>
-          الدخول كيكون بحساب Google. كناخدو الاسم، الإيميل، ومعرّف الحساب.
-          تقدر تزيد رقم التيليفون وصورة البروفيل.
-        </p>
-        <p>
-          المحل كيسجّل الاسم، والمدينة أو الحي اللي كتب، وإحداثيات هاد البلاصة باش
-          يبان للمشترين. ما كناخدوش موقع GPS المباشر ديال التيليفون.
-        </p>
-        <p>
-          المشتري كينشر طلب القطعة مع الوصف والصور. المحل كيصيفط عرض بالثمن والصور
-          والبلاصة. الشات مربوط بالعرض وكيتخزّن بين المشتري وهاد المحل، وماشي عمومي
-          للجميع.
-        </p>
-        <p>
-          شحن المحفظة كيكون بتحويل بنكي. كنسجلو المبلغ، مرجع التحويل، وتاريخ الرصيد.
-          ما كنخزنوش رقم البطاقة البنكية. المحل يقدر يصيفط سكرين شوت بالإيميل باش
-          نأكدو التحويل.
-        </p>
-        <p>
-          إلا قبلتي الإشعارات، كنخزنو رمز الإشعار باش نعلموك بالرسائل والعروض والطلبات.
-        </p>
-        <p>
-          ما كنبيعوش البيانات، وما كايناش إعلانات، وما كنصيفطوش SMS إعلاني، وما كنقراوش
-          جهات الاتصال ولا التقويم ولا الموقع المباشر. Google كيدير تسجيل الدخول.
-          السيرفر ديالنا كيخزّن الحساب والطلبات والصور والرسائل.
-        </p>
-        <p>
-          البروفيل والتيليفون والصور والطلبات والعروض والشات كيتمسحو فـ 30 يوم من بعد
-          طلب حذف الحساب. عمليات المحفظة ومراجع التحويل يمكن نبقاو محتافظين بيهم حتى
-          10 سنين إلا القانون ولا المحاسبة فرضو ذلك.
-        </p>
-        <p>
-          باش تمسح الحساب، صيفط إيميل من نفس حساب Google ل
-          <a href="mailto:support@autopartout.ma?subject=Delete%20my%20AutoPartout%20account">support@autopartout.ma</a>.
-          الخطوات كاينين فـ <a href="../delete-account/">صفحة حذف الحساب</a>.
-          البيانات كتمشي مشفرة عبر HTTPS.
-        </p>
+      <section class="lang-block" id="ar" lang="ar" dir="rtl">
+        <h2 class="lang-title">سياسة الخصوصية</h2>
+        <p>آخر تحديث: 1 ديسمبر 2026.</p>
+        <p>AutoPartout تطبيق يربط بين مشتري قطع غيار المركبات وبائعيها في المغرب. توضح هذه الصفحة البيانات التي نجمعها وسبب جمعها وكيفية طلب حذفها.</p>
+        <p>AutoPartout خدمة يديرها Yassine Rassy، مقاول ذاتي بالمغرب. التعريف الموحد للمقاولة (ICE): <span dir="ltr">002681890000052</span>. انظر <a href="../mentions-legales/#ar">الإشعار القانوني</a>.</p>
+        <p>المسؤول عن المعالجة: Yassine Rassy. للتواصل: <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>.</p>
+        <h3>الحساب</h3>
+        <p>يتم تسجيل الدخول بحساب Google. نتلقى اسمك وبريدك الإلكتروني وصورة حسابك ومعرّف الحساب. يمكنك تغيير الاسم والصورة، وإضافة مدينتك ورقم هاتف اختياري. لا يظهر رقمك ولا بريدك للمستخدمين الآخرين.</p>
+        <h3>المتجر</h3>
+        <p>إذا كنت بائعاً، نحفظ اسم المتجر وصورته ومدينته وعنوانه وأنواع المركبات والعلامات التي يبيع قطعها. يرى المشترون الاسم والصورة والمدينة والحي والتخصصات والتقييمات. قد تُحفظ إحداثيات المكان، وهي ليست موقع GPS المباشر لهاتفك.</p>
+        <h3>الطلبات والعروض والصور والتقييمات</h3>
+        <p>ينشر المشترون طلبات القطع مع الوصف والمركبة والمدينة والصور. ويرسل البائعون عروضاً بالسعر والصور والتوصيل. يرى هذه المحتويات المستخدمون المعنيون. تُظهر تقييمات المتجر الاسم الشخصي للمشتري.</p>
+        <h3>الرسائل</h3>
+        <p>المحادثة مرتبطة بعرض. تُخزَّن الرسائل ليتمكن المشتري والبائع من الاتفاق، وهي ليست عامة. تُحفظ الرسائل الموجهة إلى الدعم مع بريدك الإلكتروني للرد عليك.</p>
+        <h3>المحفظة واسترداد المبالغ</h3>
+        <p>المحفظة مخصصة للبائعين. نحفظ المبلغ والمرجع وإثبات التحويل الذي ترسله وسجل الرصيد. لا نخزّن رقم البطاقة البنكية الكامل ولا رمز الأمان. إذا اخترت إرسال الإثبات عبر WhatsApp، فإن WhatsApp يعالجه وفق قواعده الخاصة.</p>
+        <p>لاسترداد الرصيد المشترى غير المستعمل، نطلب اسمك وبريدك الإلكتروني ورقم حسابك البنكي (RIB) واسم صاحب الحساب. تُستعمل هذه المعلومات للاسترداد فقط.</p>
+        <h3>الإشعارات</h3>
+        <p>إذا سمحت بالإشعارات، نحتفظ برمز إشعار لهاتفك لإعلامك بالرسائل والعروض والطلبات.</p>
+        <h3>الموافقة</h3>
+        <p>نسجّل نسخة الشروط التي توافق عليها وتاريخ الموافقة.</p>
+        <h3>ما لا نفعله</h3>
+        <ul>
+          <li>لا نبيع بياناتك.</li>
+          <li>لا نعرض إعلانات ولا نستعمل التتبع الإعلاني.</li>
+          <li>لا نرسل رسائل SMS تسويقية.</li>
+          <li>لا نقرأ جهات الاتصال ولا التقويم ولا موقع GPS المباشر.</li>
+        </ul>
+        <h3>مقدمو الخدمات</h3>
+        <ul>
+          <li>Google وClerk: تسجيل الدخول.</li>
+          <li>Convex: الحساب والطلبات والعروض والرسائل والمحفظة.</li>
+          <li>Cloudinary: الصور وإثباتات التحويل.</li>
+          <li>Expo وGoogle وApple: إرسال الإشعارات.</li>
+          <li>Vercel: أداة الإدارة الداخلية واستمارة الاسترداد.</li>
+          <li>Resend: رسائل البريد المتعلقة بالاسترداد.</li>
+        </ul>
+        <p>يعالج مقدمو الخدمات البيانات لتشغيل AutoPartout. قد توجد خوادمهم خارج المغرب.</p>
+        <h3>مدة الحفظ</h3>
+        <ul>
+          <li>الملف الشخصي والهاتف والصور والطلبات والعروض والمحادثات: تُحذف خلال 30 يوماً من طلب حذف الحساب.</li>
+          <li>صور الطلبات المنتهية أو الملغاة: تُحذف بعد نحو 90 يوماً.</li>
+          <li>رقم RIB وبريد الاسترداد: يُحفظان حتى الاسترداد أو الرفض النهائي، ثم 12 شهراً. ويُحفظ ملف الاسترداد من دونهما من 5 إلى 10 سنوات.</li>
+          <li>عمليات المحفظة ومراجع التحويل: حتى 10 سنوات إذا فرض القانون أو المحاسبة ذلك.</li>
+          <li>إثبات موافقتك على الشروط: 10 سنوات.</li>
+        </ul>
+        <h3>حقوقك</h3>
+        <p>يمكنك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها أو الاعتراض على معالجتها بالكتابة إلى <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>. ويمكنك أيضاً اللجوء إلى اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي CNDP (القانون 09-08).</p>
+        <h3>حذف الحساب</h3>
+        <p>في التطبيق: الحساب، ثم الخصوصية والأمان، ثم حذف حسابي. ويمكنك أيضاً الكتابة إلى <a href="mailto:support@autopartout.ma?subject=Delete%20my%20AutoPartout%20account">support@autopartout.ma</a> من عنوان Google المستعمل في التطبيق. الخطوات في <a href="../delete-account/">صفحة حذف الحساب</a>.</p>
+        <h3>الأمان</h3>
+        <p>تنتقل البيانات مشفّرة بين التطبيق وخوادمنا (HTTPS).</p>
       </section>
     </main>
 
     <footer class="wrap footer">
       <a href="../">AutoPartout</a>
+      <a href="../cgu/">Conditions</a>
+      <a href="../mentions-legales/">Mentions légales</a>
+      <a href="../privacy/">Confidentialité</a>
       <a href="../delete-account/">Supprimer le compte</a>
       <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>
     </footer>
