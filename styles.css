@@ -1721,3 +1721,81 @@ html[dir='rtl'] .glance h3 {
     height: 54px;
   }
 }
+
+/* ---------- store badges: Google Play (link) + App Store "coming soon" (not a link) ---------- */
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.hero-badges {
+  margin: 14px 0 6px;
+}
+.store-badges .play-badge {
+  margin: 0;
+}
+.appstore-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 60px;
+  padding: 0 18px 0 16px;
+  border-radius: 10px;
+  background: #000;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  opacity: 0.55;
+  cursor: not-allowed;
+  user-select: none;
+  line-height: 1.1;
+}
+.appstore-badge .apple-logo {
+  flex-shrink: 0;
+}
+.appstore-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: start;
+}
+.appstore-text small {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.appstore-text strong {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+html[dir='rtl'] .appstore-text small,
+html[dir='rtl'] .appstore-text strong {
+  letter-spacing: 0;
+}
+/* on the gold banner the badges sit on gold: keep the same black badge look */
+.band-badges {
+  flex-shrink: 0;
+}
+@media (max-width: 800px) {
+  .band-badges {
+    width: 100%;
+  }
+}
+@media (max-width: 480px) {
+  .store-badges .play-badge img {
+    height: 54px;
+  }
+  .appstore-badge {
+    height: 54px;
+    padding: 0 14px 0 12px;
+    gap: 8px;
+  }
+  .appstore-badge .apple-logo {
+    width: 20px;
+    height: 23px;
+  }
+  .appstore-text strong {
+    font-size: 17px;
+  }
+}

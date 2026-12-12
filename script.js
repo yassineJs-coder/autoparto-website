@@ -4,8 +4,8 @@
 // for the visitor. Language links are plain <a href> and work without JavaScript.
 
 // WhatsApp number in international format, digits only (e.g. "212600000000").
-// While it is empty, every capture button falls back to a mailto: link to support@autopartout.ma.
-// Once it is set, the same buttons open WhatsApp (wa.me) with a short prefilled message.
+// Reserved for later: nothing on the page uses it yet. The buyer actions are the Google Play badge
+// and the "coming soon" App Store badge.
 const WHATSAPP_NUMBER = '';
 
 // Store signup form (the "Inscrire mon magasin" dialog).
@@ -120,29 +120,6 @@ document.querySelectorAll('.faq-item button').forEach((button) => {
     if (!wasOpen) item.classList.add('open');
   });
 });
-
-/* ---------- capture buttons: WhatsApp when WHATSAPP_NUMBER is set, otherwise the mailto: already in the HTML ----------
-   Each .js-cta carries its mailto: href and a data-wa-text (the WhatsApp message in the page language), so the
-   page works without JavaScript and no copy lives in this file. */
-(function setupCapture() {
-  const number = String(WHATSAPP_NUMBER).replace(/\D/g, '');
-  const wa = Boolean(number);
-  // Only the buyer CTAs go to WhatsApp; the store CTAs open the signup form (their mailto: href is the no-JS fallback).
-  document.querySelectorAll('.js-cta[data-cta="buyer"]').forEach((link) => {
-    if (wa) {
-      link.href = `https://wa.me/${number}?text=${encodeURIComponent(link.dataset.waText || '')}`;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.dataset.mode = 'wa';
-    } else {
-      delete link.dataset.mode;
-    }
-  });
-  // The Darija lines go with the WhatsApp button, so they only show when it does.
-  document.querySelectorAll('.js-darija').forEach((el) => {
-    el.hidden = !wa;
-  });
-})();
 
 /* ---------- language SUGGESTION (never a redirect) ----------
    If the browser says Arabic while the page is French (or the reverse), show a small dismissible
