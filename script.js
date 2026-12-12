@@ -319,3 +319,158 @@ document.querySelectorAll('.faq-item button').forEach((button) => {
     }
   });
 })();
+
+/* ---------- city autocomplete (store signup form) ----------
+   Static list of Moroccan cities bundled below: no API, no network call.
+   Each entry is [French name (used on FR and EN pages), Arabic name (used on /ar/)].
+   Free text stays allowed: picking a suggestion is optional. */
+const CITIES = [["Casablanca", "الدار البيضاء"], ["Rabat", "الرباط"], ["Salé", "سلا"], ["Marrakech", "مراكش"], ["Fès", "فاس"], ["Tanger", "طنجة"], ["Agadir", "أكادير"], ["Meknès", "مكناس"], ["Oujda", "وجدة"], ["Kénitra", "القنيطرة"], ["Tétouan", "تطوان"], ["Témara", "تمارة"], ["Safi", "آسفي"], ["Mohammedia", "المحمدية"], ["El Jadida", "الجديدة"], ["Béni Mellal", "بني ملال"], ["Nador", "الناظور"], ["Taza", "تازة"], ["Settat", "سطات"], ["Berrechid", "برشيد"], ["Khouribga", "خريبكة"], ["Laâyoune", "العيون"], ["Dakhla", "الداخلة"], ["Errachidia", "الرشيدية"], ["Ouarzazate", "ورزازات"], ["Guelmim", "كلميم"], ["Khémisset", "الخميسات"], ["Larache", "العرائش"], ["Ksar El Kébir", "القصر الكبير"], ["Berkane", "بركان"], ["Taourirt", "تاوريرت"], ["Al Hoceïma", "الحسيمة"], ["Chefchaouen", "شفشاون"], ["Ouezzane", "وزان"], ["Sidi Kacem", "سيدي قاسم"], ["Sidi Slimane", "سيدي سليمان"], ["Souk El Arbaâ", "سوق الأربعاء"], ["Skhirat", "الصخيرات"], ["Bouznika", "بوزنيقة"], ["Benslimane", "بنسليمان"], ["Azrou", "أزرو"], ["Ifrane", "إفران"], ["Midelt", "ميدلت"], ["Tinghir", "تنغير"], ["Zagora", "زاكورة"], ["Taroudant", "تارودانت"], ["Tiznit", "تزنيت"], ["Essaouira", "الصويرة"], ["Sidi Bennour", "سيدي بنور"], ["Youssoufia", "اليوسفية"], ["Fquih Ben Salah", "الفقيه بن صالح"], ["Azilal", "أزيلال"], ["Khénifra", "خنيفرة"], ["El Kelâa des Sraghna", "قلعة السراغنة"], ["Ben Guerir", "ابن جرير"], ["Sefrou", "صفرو"], ["Boulemane", "بولمان"], ["Jerada", "جرادة"], ["Figuig", "فكيك"], ["Guercif", "جرسيف"], ["Taounate", "تاونات"], ["Tan-Tan", "طانطان"], ["Sidi Ifni", "سيدي إفني"], ["Assa", "آسا"], ["Tata", "طاطا"], ["Smara", "السمارة"], ["Boujdour", "بوجدور"], ["Tarfaya", "طرفاية"], ["M'diq", "المضيق"], ["Fnideq", "الفنيدق"], ["Martil", "مرتيل"], ["Driouch", "الدريوش"], ["Gueltat Zemmour", "كلتة زمور"], ["Aousserd", "أوسرد"], ["Chichaoua", "شيشاوة"], ["Rehamna", "الرحامنة"], ["Sidi Bibi", "سيدي بيبي"], ["Oulad Teïma", "أولاد تايمة"], ["Biougra", "بيوكرى"], ["Imzouren", "إمزورن"], ["Aïn Harrouda", "عين حرودة"], ["Bouskoura", "بوسكورة"], ["Dar Bouazza", "دار بوعزة"], ["Médiouna", "مديونة"], ["Nouaceur", "النواصر"], ["Missour", "ميسور"], ["Erfoud", "أرفود"], ["Rissani", "الريصاني"], ["Tiflet", "تيفلت"], ["Rommani", "الرماني"]];
+
+(function setupCityAutocomplete() {
+  const input = document.getElementById('f-city');
+  const list = document.getElementById('cityList');
+  if (!input || !list) return;
+  const arabic = document.documentElement.lang === 'ar';
+  const MAX = 8;
+  let items = [];
+  let active = -1;
+
+  // Accents, case, hamza and taa marbuta variants are ignored when matching.
+  function norm(s) {
+    return String(s)
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/ة/g, 'ه')
+      .replace(/ى/g, 'ي')
+      .replace(/ؤ/g, 'و')
+      .replace(/ئ/g, 'ي')
+      .toLowerCase()
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+  const entries = CITIES.map(([fr, ar]) => {
+    const label = arabic ? ar : fr;
+    // Match against both spellings, so "casa" also works on the Arabic page.
+    return { label, keys: [norm(label), norm(arabic ? fr : ar)] };
+  });
+
+  function search(q) {
+    const n = norm(q);
+    if (!n) return [];
+    const prefix = [];
+    const word = [];
+    const inside = [];
+    entries.forEach((e) => {
+      if (e.keys.some((k) => k.startsWith(n))) prefix.push(e);
+      else if (e.keys.some((k) => k.split(/[\s-]+/).some((w) => w.startsWith(n)))) word.push(e);
+      else if (e.keys.some((k) => k.includes(n))) inside.push(e);
+    });
+    return prefix.concat(word, inside).slice(0, MAX);
+  }
+
+  function setActive(i) {
+    active = i;
+    [...list.children].forEach((li, j) => li.setAttribute('aria-selected', j === i ? 'true' : 'false'));
+    if (i >= 0) {
+      input.setAttribute('aria-activedescendant', `cityOpt${i}`);
+      list.children[i].scrollIntoView({ block: 'nearest' });
+    } else {
+      input.removeAttribute('aria-activedescendant');
+    }
+  }
+
+  function closeList() {
+    list.hidden = true;
+    input.setAttribute('aria-expanded', 'false');
+    input.removeAttribute('aria-activedescendant');
+    list.replaceChildren();
+    items = [];
+    active = -1;
+  }
+
+  // On small screens, scroll the dialog so the field and its suggestions stay above the keyboard.
+  function keepVisible() {
+    if (!matchMedia('(max-width: 600px), (pointer: coarse)').matches) return;
+    const field = input.closest('.su-field');
+    const dialog = input.closest('dialog');
+    if (field && dialog) dialog.scrollTop += field.getBoundingClientRect().top - dialog.getBoundingClientRect().top - 8;
+  }
+
+  function openList() {
+    items = search(input.value);
+    if (!items.length) return closeList();
+    list.replaceChildren(
+      ...items.map((e, i) => {
+        const li = document.createElement('li');
+        li.id = `cityOpt${i}`;
+        li.setAttribute('role', 'option');
+        li.setAttribute('aria-selected', 'false');
+        li.textContent = e.label;
+        return li;
+      }),
+    );
+    list.hidden = false;
+    input.setAttribute('aria-expanded', 'true');
+    setActive(-1);
+    keepVisible();
+  }
+
+  function choose(i) {
+    if (i < 0 || i >= items.length) return;
+    input.value = items[i].label;
+    closeList();
+    input.focus();
+  }
+
+  input.addEventListener('input', openList);
+  input.addEventListener('focus', () => {
+    if (input.value.trim()) openList();
+  });
+  input.addEventListener('keydown', (event) => {
+    const open = !list.hidden;
+    if (event.key === 'ArrowDown') {
+      event.preventDefault();
+      if (!open) openList();
+      if (items.length) setActive((active + 1) % items.length);
+    } else if (event.key === 'ArrowUp') {
+      event.preventDefault();
+      if (!open) openList();
+      if (items.length) setActive(active <= 0 ? items.length - 1 : active - 1);
+    } else if (event.key === 'Enter') {
+      if (open && active >= 0) {
+        event.preventDefault(); // pick the highlighted city instead of submitting the form
+        choose(active);
+      } else if (open) {
+        closeList();
+      }
+    } else if (event.key === 'Escape') {
+      if (open) {
+        event.preventDefault();
+        event.stopPropagation(); // don't close the dialog
+        closeList();
+      }
+    } else if (event.key === 'Tab') {
+      if (open && active >= 0) choose(active);
+      else closeList();
+    }
+  });
+  // Esc while the list is open closes only the list (the dialog would otherwise close).
+  const dialog = input.closest('dialog');
+  if (dialog) {
+    dialog.addEventListener('cancel', (event) => {
+      if (!list.hidden) {
+        event.preventDefault();
+        closeList();
+      }
+    });
+  }
+  // Mouse and touch: pointerdown keeps focus in the input; the click selects.
+  list.addEventListener('pointerdown', (event) => event.preventDefault());
+  list.addEventListener('click', (event) => {
+    const li = event.target.closest('[role="option"]');
+    if (li) choose([...list.children].indexOf(li));
+  });
+  input.addEventListener('blur', () => setTimeout(closeList, 120));
+})();

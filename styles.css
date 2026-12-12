@@ -1804,3 +1804,48 @@ html[dir='rtl'] .appstore-text strong {
 .hero .hero-badges {
   margin: 4px 0 28px;
 }
+
+/* ---------- city autocomplete (combobox + listbox) in the signup form ---------- */
+.su-combo {
+  position: relative;
+}
+.su-combo input {
+  width: 100%;
+}
+.su-listbox {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 6px);
+  inset-inline: 0;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  max-height: 264px;
+  overflow-y: auto;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+.su-listbox[hidden] {
+  display: none;
+}
+.su-listbox [role='option'] {
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  text-align: start;
+}
+.su-listbox [role='option']:hover,
+.su-listbox [role='option'][aria-selected='true'] {
+  background: var(--check-bg);
+  color: var(--text);
+}
+.su-listbox [role='option'][aria-selected='true'] {
+  box-shadow: inset 3px 0 0 var(--yellow);
+}
+html[dir='rtl'] .su-listbox [role='option'][aria-selected='true'] {
+  box-shadow: inset -3px 0 0 var(--yellow);
+}

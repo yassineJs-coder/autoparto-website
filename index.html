@@ -39,7 +39,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=18" />
+    <link rel="stylesheet" href="./styles.css?v=19" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -323,7 +323,7 @@
         <h2 id="signupTitle">Inscrire mon magasin</h2>
         <p class="su-intro">Laissez-nous vos coordonnées, nous vous recontactons pour l’inscription.</p>
         <div class="su-field"><label for="f-name">Nom du magasin</label><input id="f-name" name="shop_name" type="text" maxlength="80" autocomplete="organization" required data-label="Nom du magasin" /><span class="su-err" data-for="f-name" hidden></span></div>
-        <div class="su-field"><label for="f-city">Ville</label><input id="f-city" name="city" type="text" maxlength="60" autocomplete="address-level2" required data-label="Ville" /><span class="su-err" data-for="f-city" hidden></span></div>
+        <div class="su-field"><label for="f-city">Ville</label><div class="su-combo"><input id="f-city" name="city" type="text" maxlength="60" autocomplete="off" required data-label="Ville" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cityList" /><ul class="su-listbox" id="cityList" role="listbox" aria-label="Ville" hidden></ul></div><span class="su-err" data-for="f-city" hidden></span></div>
         <div class="su-field"><label for="f-contact">Personne à contacter</label><input id="f-contact" name="contact_name" type="text" maxlength="80" autocomplete="name" required data-label="Personne à contacter" /><span class="su-err" data-for="f-contact" hidden></span></div>
         <div class="su-field"><label for="f-phone">Téléphone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" maxlength="25" autocomplete="tel" placeholder="06 12 34 56 78" required dir="ltr" data-label="Téléphone" /><span class="su-err" data-for="f-phone" hidden></span></div>
         <div class="su-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
@@ -335,6 +335,6 @@
       <script type="application/json" id="signupMsgs">{"req": "Ce champ est obligatoire.", "phone": "Numéro de téléphone invalide.", "consent": "Merci d’accepter pour continuer."}</script>
     </dialog>
 
-    <script src="./script.js?v=17"></script>
+    <script src="./script.js?v=19"></script>
   </body>
 </html>
