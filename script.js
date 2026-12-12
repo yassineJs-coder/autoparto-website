@@ -9,11 +9,11 @@
 const WHATSAPP_NUMBER = '';
 
 // Store signup form (the "Inscrire mon magasin" dialog).
-// FORM_ENDPOINT: URL that receives the JSON POST. While it is empty the form still opens and validates,
-// then falls back to a pre-filled mailto: to support@autopartout.ma.
-// FORM_API_KEY: optional public (anon/publishable) key, sent as `apikey` + Bearer when the endpoint is a Supabase REST URL.
-const FORM_ENDPOINT = '';
-const FORM_API_KEY = '';
+// FORM_ENDPOINT: Supabase REST URL of the insert-only `store_signups` table (anon may INSERT, never SELECT).
+// While it is empty the form still opens and validates, then falls back to a pre-filled mailto: to support@autopartout.ma.
+// FORM_API_KEY: the project's public publishable key (safe to expose), sent as `apikey` + `Authorization: Bearer`.
+const FORM_ENDPOINT = 'https://jwwtpaspzttmpwgleinr.supabase.co/rest/v1/store_signups';
+const FORM_API_KEY = 'sb_publishable_hfhD-yivf_cD8CtnXcqjuA_u3b3ga9G';
 
 const KEYS = { lang: 'autopartout_lang', dismissed: 'autopartout_lang_hint_dismissed' };
 
@@ -279,16 +279,25 @@ document.querySelectorAll('.faq-item button').forEach((button) => {
     submit.textContent = dialog.dataset.sending;
     try {
       const headers = { 'Content-Type': 'application/json', Accept: 'application/json' };
+      let body = data;
       if (FORM_API_KEY) {
         headers.apikey = FORM_API_KEY;
         headers.Authorization = `Bearer ${FORM_API_KEY}`;
         headers.Prefer = 'return=minimal';
+        // Columns of public.store_signups only (the table has no consent/lang columns).
+        body = { store_name: data.shop_name, city: data.city, contact_name: data.contact_name, phone: data.phone };
       }
-      const response = await fetch(endpoint, { method: 'POST', headers, body: JSON.stringify(data) });
+      const response = await fetch(endpoint, { method: 'POST', headers, body: JSON.stringify(body) });
       if (!response.ok) throw new Error(String(response.status));
       done();
     } catch {
+      // Localized error message + the mailto fallback, pre-filled with what the store typed.
       errBox.textContent = dialog.dataset.err;
+      errBox.append(' ');
+      const mail = document.createElement('a');
+      mail.href = mailto(data);
+      mail.textContent = dialog.dataset.mailLabel || 'E-mail';
+      errBox.append(mail);
       errBox.hidden = false;
       submit.disabled = false;
       submit.textContent = submitLabel;
