@@ -1,396 +1,325 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="dark">
+<html lang="fr" dir="ltr" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AutoPartout — Toute pièce. Partout. Rapidement.</title>
-    <meta
-      name="description"
-      content="AutoPartout relie acheteurs et vendeurs de pièces auto au Maroc. Neuves, d'occasion ou rares, tout au même endroit."
-    />
+    <title>Pièces auto au Maroc : neuves, d'occasion | autopartout</title>
+    <meta name="description" content="Publiez votre demande de pièce auto et recevez les offres de magasins au Maroc. Pièces neuves, d'occasion ou rares pour voiture, camion, moto et trottinette." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://autopartout.ma/" />
+    <link rel="alternate" hreflang="fr" href="https://autopartout.ma/" />
+    <link rel="alternate" hreflang="ar" href="https://autopartout.ma/ar/" />
+    <link rel="alternate" hreflang="en" href="https://autopartout.ma/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://autopartout.ma/" />
     <link rel="icon" href="./favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
     <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
     <meta name="theme-color" content="#1A160F" />
-    <link rel="canonical" href="https://autopartout.ma/" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="autopartout" />
+    <meta property="og:locale" content="fr_MA" />
+    <meta property="og:locale:alternate" content="ar_MA" />
+    <meta property="og:locale:alternate" content="en_US" />
     <meta property="og:url" content="https://autopartout.ma/" />
-    <meta property="og:title" content="AutoPartout — Toute pièce. Partout. Rapidement." />
-    <meta property="og:description" content="Publie ta demande, reçois des offres de vendeurs au Maroc." />
-    <meta property="og:image" content="https://autopartout.ma/assets/icon-512.png" />
+    <meta property="og:title" content="Pièces auto au Maroc : neuves, d'occasion ou rares | autopartout" />
+    <meta property="og:description" content="Publiez votre demande, comparez les offres des magasins et choisissez la bonne pièce auto au Maroc." />
+    <meta property="og:image" content="https://autopartout.ma/assets/og-fr-1200x630.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="autopartout : pièces auto au Maroc, neuves, d'occasion ou rares" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pièces auto au Maroc | autopartout" />
+    <meta name="twitter:description" content="Publiez votre demande, comparez les offres des magasins et choisissez la bonne pièce auto au Maroc." />
+    <meta name="twitter:image" content="https://autopartout.ma/assets/og-fr-1200x630.png" />
+    <meta name="twitter:image:alt" content="autopartout : pièces auto au Maroc, neuves, d'occasion ou rares" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=12" />
+    <link rel="stylesheet" href="./styles.css?v=13" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://autopartout.ma/#organization",
+      "name": "autopartout",
+      "url": "https://autopartout.ma/",
+      "logo": "https://autopartout.ma/assets/icon-512.png",
+      "email": "support@autopartout.ma",
+      "description": "autopartout est une marketplace marocaine de pièces auto. Les acheteurs publient une demande, les magasins répondent avec une offre : pièces neuves, d'occasion ou rares.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Maroc"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@autopartout.ma"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://autopartout.ma/#website",
+      "url": "https://autopartout.ma/",
+      "name": "autopartout",
+      "inLanguage": "fr",
+      "publisher": {
+        "@id": "https://autopartout.ma/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://autopartout.ma/#faq",
+      "inLanguage": "fr",
+      "url": "https://autopartout.ma/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment trouver une pièce auto au Maroc avec autopartout ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vous publiez une demande : vous choisissez le type de véhicule (voiture, camion, moto ou trottinette électrique), vous décrivez la pièce et vous ajoutez des photos. Les magasins répondent ensuite avec leurs offres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment marchent les offres des magasins ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un magasin envoie une offre avec un prix et l'état de la pièce. Vous l'acceptez ou vous la refusez. Après l'acceptation, l'acheteur confirme la réception et le magasin confirme le paiement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Est-ce que je paie la pièce dans l'application ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Vous payez la pièce directement au magasin, en dehors de l'application. Ensuite, les deux confirment dans l'application."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment écrire à un magasin ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le chat s'ouvre depuis une offre. Chaque conversation reste liée à la pièce concernée."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on chercher des pièces d'occasion ou des pièces rares ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui : autopartout couvre les pièces neuves, les pièces d'occasion et les pièces rares. Vous les demandez de la même façon, avec une description et des photos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels véhicules sont concernés ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les voitures, les camions, les motos et les trottinettes électriques."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dans quelles langues fonctionne autopartout ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'application suit la langue que vous choisissez : français, arabe ou anglais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment contacter autopartout ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Écrivez à support@autopartout.ma."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  
+    <script>try{var t=localStorage.getItem('autopartout_theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
   </head>
   <body>
+    <a class="skip-link" href="#top">Aller au contenu</a>
     <header class="nav">
       <div class="wrap nav-inner">
-        <a class="brand" href="#top">
-          <img class="brand-logo brand-logo-dark" src="./assets/logo-dark.png" width="480" height="149" alt="AutoPartout" />
-          <img class="brand-logo brand-logo-light" src="./assets/logo-light.png" width="480" height="149" alt="AutoPartout" />
-        </a>
-        <nav class="nav-links">
-          <a href="#how" data-i18n="nav.how"></a>
-          <a href="#roles" data-i18n="nav.roles"></a>
-          <a href="#features" data-i18n="nav.features"></a>
-          <a href="#faq" data-i18n="nav.faq"></a>
-        </nav>
+        <a class="brand" href="#top"><img class="brand-logo brand-logo-dark" src="./assets/logo-dark.png" width="480" height="149" alt="autopartout" /><img class="brand-logo brand-logo-light" src="./assets/logo-light.png" width="480" height="149" alt="autopartout" /></a>
+        <nav class="nav-links" aria-label="Comment ça marche"><a href="#how">Comment ça marche</a><a href="#magasin">Pour les magasins</a><a href="#features">Fonctions</a><a href="#faq">FAQ</a></nav>
         <div class="nav-actions">
           <div class="lang">
-            <button class="lang-btn" id="langToggle" aria-label="Language">EN</button>
-            <div class="lang-menu" id="langMenu">
-              <button data-lang="en">English</button>
-              <button data-lang="fr">Français</button>
-              <button data-lang="ar">العربية</button>
-            </div>
+            <button class="lang-btn" id="langToggle" type="button" aria-label="Langue" aria-haspopup="true" aria-expanded="false">FR</button>
+            <div class="lang-menu" id="langMenu"><a href="./" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a><a href="ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a><a href="en/" hreflang="en" lang="en" data-lang="en">English</a></div>
           </div>
-          <button class="icon-btn" id="themeToggle" aria-label="Theme">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z" />
-            </svg>
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Theme">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z" /></svg>
           </button>
-          <a class="btn btn-primary" href="#download" data-i18n="nav.cta"></a>
-          <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-controls="mobileNav" aria-expanded="false">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M4 7h16M4 12h16M4 17h16" />
-            </svg>
+          <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-controls="mobileNav" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
           </button>
         </div>
       </div>
-      <div class="wrap mobile-drawer" id="mobileNav">
-        <a href="#how" data-i18n="nav.how"></a>
-        <a href="#roles" data-i18n="nav.roles"></a>
-        <a href="#features" data-i18n="nav.features"></a>
-        <a href="#faq" data-i18n="nav.faq"></a>
-        <a href="#download" data-i18n="nav.cta"></a>
-      </div>
+      <div class="wrap mobile-drawer" id="mobileNav"><a href="#how">Comment ça marche</a><a href="#magasin">Pour les magasins</a><a href="#features">Fonctions</a><a href="#faq">FAQ</a></div>
     </header>
 
     <main id="top">
       <section class="hero">
         <div class="wrap hero-grid">
           <div>
-            <div class="kicker">
-              <span class="kicker-dot"></span>
-              <span data-i18n="hero.kicker"></span>
-            </div>
-            <h1>
-              <span data-i18n="hero.t1"></span>
-              <span class="accent" data-i18n="hero.t2"></span>
-              <span data-i18n="hero.t3"></span>
-            </h1>
-            <p class="lead" data-i18n="hero.lead"></p>
+            <div class="kicker"><span class="kicker-dot"></span><span>Neuf · occasion · rare</span></div>
+            <h1><span>Toute pièce.</span><span class="accent">Partout.</span><span>Rapidement.</span><span class="vh"> Pièces auto au Maroc : neuves, d'occasion ou rares.</span></h1>
+            <p class="lead">Publiez votre demande de pièce, les magasins vous envoient leurs offres.</p>
             <div class="hero-actions">
-              <a class="btn btn-primary btn-lg" href="#download" data-i18n="hero.cta"></a>
-              <a class="btn btn-ghost btn-lg" href="#how" data-i18n="hero.secondary"></a>
+              <a class="btn btn-primary btn-lg js-cta" data-cta="buyer" href="mailto:support@autopartout.ma?subject=Demande%20de%20pi%C3%A8ce%20%E2%80%94%20autopartout&amp;body=Bonjour%20autopartout%2C%20je%20cherche%20cette%20pi%C3%A8ce%C2%A0%3A%20" data-wa-text="Bonjour autopartout, je cherche cette pièce : ">Envoyer ma demande par e-mail</a>
+              <a class="btn btn-ghost btn-lg js-cta" data-cta="store" href="mailto:support@autopartout.ma?subject=Inscription%20magasin%20%E2%80%94%20autopartout&amp;body=Bonjour%20autopartout%2C%20je%20suis%20un%20magasin%20de%20pi%C3%A8ces%20et%20je%20souhaite%20m%27inscrire." aria-haspopup="dialog">Inscrire mon magasin</a>
             </div>
-            <div class="stats">
-              <div>
-                <strong data-i18n="stats.s1v"></strong>
-                <span class="stat-label" data-i18n="stats.s1l"></span>
-              </div>
-              <div>
-                <strong dir="ltr">24<span class="stat-accent">/</span>7</strong>
-                <span class="stat-label" data-i18n="stats.s2l"></span>
-              </div>
-              <div>
-                <strong dir="ltr">0 <span class="stat-accent">DH</span></strong>
-                <span class="stat-label" data-i18n="stats.s3l"></span>
-              </div>
-            </div>
+            <p class="darija js-darija" lang="fr" hidden>Sift talab dyal l piasa, l-maghazin kay-jawbouk.</p>
+            <div class="stats"><div><strong>Maroc</strong><span class="stat-label">Marketplace de pièces</span></div><div><strong>4</strong><span class="stat-label">Types de véhicules</span></div><div><strong>3</strong><span class="stat-label">Langues</span></div></div>
           </div>
-
           <div class="phones" aria-hidden="true">
             <div class="phone phone-a">
               <div class="phone-screen">
                 <div class="phone-status"><span class="notch"></span></div>
                 <div class="phone-head">
-                  <span>AutoPartout</span>
-                  <span class="bell">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <path d="M6 8a6 6 0 1 1 12 0c0 7 3 7 3 9H3s3-2 3-9" />
-                      <path d="M10 20a2 2 0 0 0 4 0" />
-                    </svg>
-                  </span>
+                  <span>autopartout</span>
+                  <span class="bell"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 7 3 9H3s3-2 3-9" /><path d="M10 20a2 2 0 0 0 4 0" /></svg></span>
                 </div>
-                <div class="search" data-i18n="mock.search"></div>
+                <div class="search">Chercher une demande...</div>
                 <div class="mini-card">
-                  <strong data-i18n="mock.part1"></strong>
+                  <strong>Plaquettes de frein</strong>
                   <span>Toyota Camry 2018</span>
-                  <div class="pill" data-i18n="mock.awaiting"></div>
-                  <div class="price">450 MAD</div>
+                  <div class="pill">En attente d’offres</div>
                 </div>
                 <div class="mini-card">
-                  <strong data-i18n="mock.part2"></strong>
+                  <strong>Rétroviseur</strong>
                   <span>Dacia Logan 2020</span>
-                  <div class="pill" data-i18n="mock.offers"></div>
-                  <div class="price">120 MAD</div>
+                  <div class="pill">Offres reçues</div>
                 </div>
                 <div class="tabbar">
-                  <div class="on">Home</div>
+                  <div class="on">Demandes</div>
                   <div><div class="mid">+</div></div>
                   <div>Compte</div>
                 </div>
               </div>
             </div>
-
             <div class="phone phone-b">
               <div class="phone-screen">
                 <div class="phone-status"><span class="notch"></span></div>
-                <div class="phone-head">
-                  <span class="back-dot"></span>
-                  <span data-i18n="mock.create"></span>
-                  <span class="head-spacer"></span>
-                </div>
+                <div class="phone-head"><span class="back-dot"></span><span>Nouvelle demande</span><span class="head-spacer"></span></div>
                 <div class="grid-2">
-                  <div class="cat on">
-                    <div class="icon-circle">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg>
-                    </div>
-                    <span data-i18n="vehicles.car"></span>
-                  </div>
-                  <div class="cat">
-                    <div class="icon-circle">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg>
-                    </div>
-                    <span data-i18n="vehicles.truck"></span>
-                  </div>
-                  <div class="cat">
-                    <div class="icon-circle">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg>
-                    </div>
-                    <span data-i18n="vehicles.moto"></span>
-                  </div>
-                  <div class="cat">
-                    <div class="icon-circle">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg>
-                    </div>
-                    <span data-i18n="vehicles.escooter"></span>
-                  </div>
+                  <div class="cat on"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><span>Voiture</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><span>Camion</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><span>Moto</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><span>Trottinette</span></div>
                 </div>
-                <div class="continue" data-i18n="mock.continue"></div>
+                <div class="continue">Continuer</div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span data-i18n="ticker.c1"></span>
-          <span data-i18n="ticker.c2"></span>
-          <span data-i18n="ticker.c3"></span>
-          <span data-i18n="ticker.c4"></span>
-          <span data-i18n="ticker.c5"></span>
-          <span data-i18n="ticker.c6"></span>
-          <span data-i18n="ticker.c1"></span>
-          <span data-i18n="ticker.c2"></span>
-          <span data-i18n="ticker.c3"></span>
-          <span data-i18n="ticker.c4"></span>
-          <span data-i18n="ticker.c5"></span>
-          <span data-i18n="ticker.c6"></span>
-        </div>
-      </div>
+      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Photos sur la demande</span><span>Chat sur l’offre</span><span>Double confirmation</span><span>Voiture · Camion · Moto · Trottinette</span><span>Pièce payée hors de l’application</span><span>Photos sur la demande</span><span>Chat sur l’offre</span><span>Double confirmation</span><span>Voiture · Camion · Moto · Trottinette</span><span>Pièce payée hors de l’application</span><span>Photos sur la demande</span><span>Chat sur l’offre</span><span>Double confirmation</span><span>Voiture · Camion · Moto · Trottinette</span><span>Pièce payée hors de l’application</span><span>Photos sur la demande</span><span>Chat sur l’offre</span><span>Double confirmation</span><span>Voiture · Camion · Moto · Trottinette</span><span>Pièce payée hors de l’application</span></div></div>
 
       <section class="section" id="how">
         <div class="wrap">
-          <p class="eyebrow" data-i18n="how.eyebrow"></p>
-          <h2 data-i18n="how.title"></h2>
-          <p class="section-lead" data-i18n="how.lead"></p>
-          <div class="steps">
-            <article class="step">
-              <div class="step-num">01</div>
-              <h3 data-i18n="how.s1t"></h3>
-              <p data-i18n="how.s1d"></p>
-            </article>
-            <article class="step">
-              <div class="step-num">02</div>
-              <h3 data-i18n="how.s2t"></h3>
-              <p data-i18n="how.s2d"></p>
-            </article>
-            <article class="step">
-              <div class="step-num">03</div>
-              <h3 data-i18n="how.s3t"></h3>
-              <p data-i18n="how.s3d"></p>
-            </article>
-            <article class="step">
-              <div class="step-num">04</div>
-              <h3 data-i18n="how.s4t"></h3>
-              <p data-i18n="how.s4d"></p>
-            </article>
-          </div>
+          <p class="eyebrow">Le fonctionnement</p>
+          <h2>Comment ça marche</h2>
+          <p class="section-lead">Trois étapes, de votre demande à la bonne pièce.</p>
+          <div class="steps steps-3"><article class="step"><div class="step-num">01</div><h3>Publiez votre demande</h3><p>Indiquez votre véhicule et la pièce recherchée. Ajoutez une photo si vous en avez une.</p></article><article class="step"><div class="step-num">02</div><h3>Recevez les offres des magasins</h3><p>Les magasins qui ont la pièce vous répondent avec leur offre : prix et état de la pièce.</p></article><article class="step"><div class="step-num">03</div><h3>Choisissez la meilleure</h3><p>Comparez les offres reçues, puis acceptez celle qui vous convient.</p></article></div>
         </div>
       </section>
 
       <section class="section" id="vehicles">
         <div class="wrap">
-          <p class="eyebrow" data-i18n="vehicles.eyebrow"></p>
-          <h2 data-i18n="vehicles.title"></h2>
-          <p class="section-lead" data-i18n="vehicles.lead"></p>
-          <div class="vehicles">
-            <article class="vehicle">
-              <div class="icon-circle">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg>
-              </div>
-              <h3 data-i18n="vehicles.car"></h3>
-            </article>
-            <article class="vehicle">
-              <div class="icon-circle">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg>
-              </div>
-              <h3 data-i18n="vehicles.truck"></h3>
-            </article>
-            <article class="vehicle">
-              <div class="icon-circle">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg>
-              </div>
-              <h3 data-i18n="vehicles.moto"></h3>
-            </article>
-            <article class="vehicle">
-              <div class="icon-circle">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg>
-              </div>
-              <h3 data-i18n="vehicles.escooter"></h3>
-            </article>
-          </div>
+          <p class="eyebrow">Véhicules</p>
+          <h2>Pièces auto pour voiture, camion, moto et trottinette électrique</h2>
+          <p class="section-lead">Les types de véhicules que vous retrouvez dans l'application.</p>
+          <div class="vehicles"><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><h3>Voiture</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><h3>Camion</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><h3>Moto</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><h3>Trottinette électrique</h3></article></div>
         </div>
       </section>
 
-      <section class="section" id="roles">
+      <section class="section" id="magasin">
         <div class="wrap">
-          <p class="eyebrow" data-i18n="roles.eyebrow"></p>
-          <h2 data-i18n="roles.title"></h2>
-          <p class="section-lead" data-i18n="roles.lead"></p>
-          <div class="roles">
-            <article class="role">
-              <p class="role-tag" data-i18n="roles.buyerTag"></p>
-              <h3 data-i18n="roles.buyerTitle"></h3>
-              <p data-i18n="roles.buyerLead"></p>
-              <ul>
-                <li data-i18n="roles.b1"></li>
-                <li data-i18n="roles.b2"></li>
-                <li data-i18n="roles.b3"></li>
-              </ul>
-            </article>
-            <article class="role">
-              <p class="role-tag" data-i18n="roles.sellerTag"></p>
-              <h3 data-i18n="roles.sellerTitle"></h3>
-              <p data-i18n="roles.sellerLead"></p>
-              <ul>
-                <li data-i18n="roles.s1"></li>
-                <li data-i18n="roles.s2"></li>
-                <li data-i18n="roles.s3"></li>
-              </ul>
-            </article>
-          </div>
+          <p class="eyebrow">Pour les magasins</p>
+          <h2>Vous êtes un magasin ?</h2>
+          <p class="section-lead">Recevez les demandes des acheteurs et répondez avec votre offre, depuis votre téléphone.</p>
+          <div class="features features-3"><article class="feature"><h3>Les demandes des acheteurs</h3><p>Consultez les pièces recherchées et filtrez par ville ou par type de véhicule.</p></article><article class="feature"><h3>Envoyez vos offres</h3><p>Indiquez votre prix et l’état de la pièce, ajoutez des photos.</p></article><article class="feature"><h3>Votre page magasin</h3><p>Adresse, spécialités, marques et avis de vos clients, au même endroit.</p></article></div>
+          <div class="section-actions"><a class="btn btn-primary btn-lg js-cta" data-cta="store" href="mailto:support@autopartout.ma?subject=Inscription%20magasin%20%E2%80%94%20autopartout&amp;body=Bonjour%20autopartout%2C%20je%20suis%20un%20magasin%20de%20pi%C3%A8ces%20et%20je%20souhaite%20m%27inscrire." aria-haspopup="dialog">Inscrire mon magasin</a></div>
         </div>
       </section>
 
       <section class="section" id="features">
         <div class="wrap">
-          <p class="eyebrow" data-i18n="features.eyebrow"></p>
-          <h2 data-i18n="features.title"></h2>
-          <p class="section-lead" data-i18n="features.lead"></p>
-          <div class="features">
-            <article class="feature">
-              <h3 data-i18n="features.f1t"></h3>
-              <p data-i18n="features.f1d"></p>
-            </article>
-            <article class="feature">
-              <h3 data-i18n="features.f2t"></h3>
-              <p data-i18n="features.f2d"></p>
-            </article>
-            <article class="feature">
-              <h3 data-i18n="features.f3t"></h3>
-              <p data-i18n="features.f3d"></p>
-            </article>
-            <article class="feature">
-              <h3 data-i18n="features.f4t"></h3>
-              <p data-i18n="features.f4d"></p>
-            </article>
-            <article class="feature">
-              <h3 data-i18n="features.f5t"></h3>
-              <p data-i18n="features.f5d"></p>
-            </article>
-            <article class="feature">
-              <h3 data-i18n="features.f6t"></h3>
-              <p data-i18n="features.f6d"></p>
-            </article>
-          </div>
+          <p class="eyebrow">Le produit</p>
+          <h2>Tout ce qu’il faut. Rien de plus.</h2>
+          <p class="section-lead">Pensé pour la façon dont les pièces circulent au Maroc : photos, chat et confirmation claire.</p>
+          <div class="features"><article class="feature"><h3>Photos sur la demande</h3><p>Les magasins voient la pièce avant de répondre.</p></article><article class="feature"><h3>Chat sur l’offre</h3><p>Les messages restent attachés à l’offre, pas dans une boîte de réception générale.</p></article><article class="feature"><h3>Notifications</h3><p>Nouvelle offre, acceptation, réception et paiement.</p></article><article class="feature"><h3>Français, arabe, anglais</h3><p>L’application suit la langue que vous choisissez.</p></article><article class="feature"><h3>Un historique clair</h3><p>Les échanges en cours restent à part, les échanges terminés vont dans l’historique.</p></article><article class="feature"><h3>Double confirmation</h3><p>L’acheteur confirme la réception, le magasin confirme le paiement.</p></article></div>
         </div>
       </section>
 
       <section class="section" id="faq">
         <div class="wrap">
-          <p class="eyebrow" data-i18n="faq.eyebrow"></p>
-          <h2 data-i18n="faq.title"></h2>
-          <div class="faq-item open">
-            <button type="button" data-i18n="faq.q1"></button>
-            <p data-i18n="faq.a1"></p>
-          </div>
-          <div class="faq-item">
-            <button type="button" data-i18n="faq.q2"></button>
-            <p data-i18n="faq.a2"></p>
-          </div>
-          <div class="faq-item">
-            <button type="button" data-i18n="faq.q3"></button>
-            <p data-i18n="faq.a3"></p>
-          </div>
-          <div class="faq-item">
-            <button type="button" data-i18n="faq.q4"></button>
-            <p data-i18n="faq.a4"></p>
-          </div>
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions fréquentes sur autopartout</h2>
+          <div class="faq-item open"><button type="button">Comment trouver une pièce auto au Maroc avec autopartout ?</button><p>Vous publiez une demande : vous choisissez le type de véhicule (voiture, camion, moto ou trottinette électrique), vous décrivez la pièce et vous ajoutez des photos. Les magasins répondent ensuite avec leurs offres.</p></div><div class="faq-item"><button type="button">Comment marchent les offres des magasins ?</button><p>Un magasin envoie une offre avec un prix et l'état de la pièce. Vous l'acceptez ou vous la refusez. Après l'acceptation, l'acheteur confirme la réception et le magasin confirme le paiement.</p></div><div class="faq-item"><button type="button">Est-ce que je paie la pièce dans l'application ?</button><p>Non. Vous payez la pièce directement au magasin, en dehors de l'application. Ensuite, les deux confirment dans l'application.</p></div><div class="faq-item"><button type="button">Comment écrire à un magasin ?</button><p>Le chat s'ouvre depuis une offre. Chaque conversation reste liée à la pièce concernée.</p></div><div class="faq-item"><button type="button">Peut-on chercher des pièces d'occasion ou des pièces rares ?</button><p>Oui : autopartout couvre les pièces neuves, les pièces d'occasion et les pièces rares. Vous les demandez de la même façon, avec une description et des photos.</p></div><div class="faq-item"><button type="button">Quels véhicules sont concernés ?</button><p>Les voitures, les camions, les motos et les trottinettes électriques.</p></div><div class="faq-item"><button type="button">Dans quelles langues fonctionne autopartout ?</button><p>L'application suit la langue que vous choisissez : français, arabe ou anglais.</p></div><div class="faq-item"><button type="button">Comment contacter autopartout ?</button><p>Écrivez à support@autopartout.ma.</p></div>
         </div>
       </section>
 
-      <section class="section" id="download">
+      <section class="section about" id="about">
+        <div class="wrap">
+          <p class="eyebrow">À propos</p>
+          <h2>autopartout, marketplace de pièces auto au Maroc</h2>
+          <p class="section-lead">autopartout est une marketplace marocaine de pièces détachées auto (ou pièces de rechange). Elle met en relation les acheteurs, qui publient une demande, et les magasins, qui répondent avec une offre.</p><p class="section-lead">Le site est édité par Yassine Rassy, auto-entrepreneur à Casablanca.</p><p class="section-lead"><a href="./mentions-legales/">Mentions légales</a> · <a href="mailto:support@autopartout.ma">support@autopartout.ma</a></p>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
         <div class="wrap">
           <div class="cta-band">
             <div>
-              <h2 data-i18n="cta.title"></h2>
-              <p data-i18n="cta.lead"></p>
+              <h2>Besoin d'une pièce ?</h2>
+              <p>Envoyez votre demande, les magasins vous répondent.</p>
             </div>
-            <div class="store-btns">
-              <a class="store-btn js-store-ios">
-                <svg class="store-logo" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.3 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-.1 2.9-2.2c.7-1.1 1-2.1 1-2.2-.1 0-2.3-.9-2.3-3.3zM14.7 6.3c.6-.8 1.1-1.9.9-3-1 .1-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.2-.5 2.9-1.4z"/>
-                </svg>
-                <span>
-                  <small data-i18n="store.iosTop"></small>
-                  <strong data-i18n="store.iosName"></strong>
-                </span>
-              </a>
-              <a class="store-btn js-store-android">
-                <svg class="store-logo" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path fill="#34A853" d="M12.5 12.2 3.8 21.3c.2.4.6.7 1.1.7.3 0 .5-.1.8-.2l9.7-5.6-2.9-4z"/>
-                  <path fill="#4285F4" d="M20.4 10.2 17.4 8.5l-3.1 3.7 3.1 3.7 3-1.7c.8-.5.8-1.8 0-2.3z"/>
-                  <path fill="#FBBC04" d="M3.8 2.7c-.1.2-.2.4-.2.7v17.2c0 .3.1.5.2.7l8.9-8.6L3.8 2.7z"/>
-                  <path fill="#EA4335" d="M12.5 11.8 15.4 8.5 5.7 2.9C5.4 2.7 5.2 2.6 4.9 2.6c-.5 0-.9.3-1.1.7l8.7 8.5z"/>
-                </svg>
-                <span>
-                  <small data-i18n="store.androidTop"></small>
-                  <strong data-i18n="store.androidName"></strong>
-                </span>
-              </a>
-            </div>
+            <a class="btn btn-dark btn-lg js-cta" data-cta="buyer" href="mailto:support@autopartout.ma?subject=Demande%20de%20pi%C3%A8ce%20%E2%80%94%20autopartout&amp;body=Bonjour%20autopartout%2C%20je%20cherche%20cette%20pi%C3%A8ce%C2%A0%3A%20" data-wa-text="Bonjour autopartout, je cherche cette pièce : ">Envoyer ma demande par e-mail</a>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="wrap footer">
-      <span>© 2026 AutoPartout</span>
-      <a href="./cgu/" data-i18n="footer.terms">Conditions</a>
-      <a href="./mentions-legales/" data-i18n="footer.legal">Mentions légales</a>
-      <a href="./privacy/" data-i18n="footer.privacy">Confidentialité</a>
-      <a href="./delete-account/" data-i18n="footer.delete">Supprimer le compte</a>
+      <span>© 2026 autopartout</span>
+      <a href="./cgu/">Conditions</a><a href="./mentions-legales/">Mentions légales</a><a href="./privacy/">Confidentialité</a><a href="./delete-account/">Supprimer le compte</a>
       <a href="mailto:support@autopartout.ma">support@autopartout.ma</a>
+      <span class="footer-langs"><a href="./" hreflang="fr" lang="fr">Français</a> · <a href="ar/" hreflang="ar" lang="ar">العربية</a> · <a href="en/" hreflang="en" lang="en">English</a></span>
     </footer>
 
-    <script src="./script.js?v=12"></script>
+    <dialog class="su-dialog" id="signupDialog" aria-labelledby="signupTitle" data-mail-subject="Inscription magasin — autopartout" data-mail-intro="Bonjour autopartout, je souhaite inscrire mon magasin." data-sending="Envoi…" data-err="Une erreur est survenue. Réessayez ou écrivez-nous à support@autopartout.ma." data-lang="fr">
+      <form class="su-form" id="signupForm" method="post" novalidate>
+        <button class="su-x" type="button" data-close aria-label="Fermer">×</button>
+        <h2 id="signupTitle">Inscrire mon magasin</h2>
+        <p class="su-intro">Laissez-nous vos coordonnées, nous vous recontactons pour l’inscription.</p>
+        <div class="su-field"><label for="f-name">Nom du magasin</label><input id="f-name" name="shop_name" type="text" maxlength="80" autocomplete="organization" required data-label="Nom du magasin" /><span class="su-err" data-for="f-name" hidden></span></div>
+        <div class="su-field"><label for="f-city">Ville</label><input id="f-city" name="city" type="text" maxlength="60" autocomplete="address-level2" required data-label="Ville" /><span class="su-err" data-for="f-city" hidden></span></div>
+        <div class="su-field"><label for="f-contact">Personne à contacter</label><input id="f-contact" name="contact_name" type="text" maxlength="80" autocomplete="name" required data-label="Personne à contacter" /><span class="su-err" data-for="f-contact" hidden></span></div>
+        <div class="su-field"><label for="f-phone">Téléphone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" maxlength="25" autocomplete="tel" placeholder="06 12 34 56 78" required dir="ltr" data-label="Téléphone" /><span class="su-err" data-for="f-phone" hidden></span></div>
+        <div class="su-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+        <div class="su-field su-consent"><label><input id="f-consent" name="consent" type="checkbox" required /> <span>J’accepte qu’autopartout utilise ces informations pour me recontacter au sujet de l’inscription de mon magasin. <a href="./privacy/">Politique de confidentialité</a></span></label><span class="su-err" data-for="f-consent" hidden></span></div>
+        <p class="su-note" data-note hidden>L’envoi direct n’est pas encore activé : votre application e-mail va s’ouvrir avec les informations déjà remplies.</p>
+        <p class="su-error" role="alert" data-error hidden></p>
+        <button class="btn btn-primary btn-lg su-submit" type="submit">Envoyer</button>
+        <div class="su-ok" data-ok hidden tabindex="-1"><h3>Merci !</h3><p>Nous avons bien reçu votre demande d’inscription.</p><button class="btn btn-ghost" type="button" data-close>Fermer</button></div>
+      </form>
+      <script type="application/json" id="signupMsgs">{"req": "Ce champ est obligatoire.", "phone": "Numéro de téléphone invalide.", "consent": "Merci d’accepter pour continuer."}</script>
+    </dialog>
+
+    <script src="./script.js?v=13"></script>
   </body>
 </html>

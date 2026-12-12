@@ -1191,3 +1191,349 @@ html[data-theme='light'] .brand-logo-light { display: block; }
 @media (max-width: 640px) {
   .brand-logo { height: 32px; }
 }
+
+/* =====================================================================
+   Static multi-language landing (/, /ar/, /en/): additions on top of the
+   live design. Same tokens, fonts and components as above.
+   ===================================================================== */
+:root {
+  --err: #ff8f85;
+  --field: #3a3a3a;
+}
+html[data-theme='light'] {
+  --err: #b3261e;
+  --field: #8f8473;
+}
+
+.vh,
+h1 .vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 16px;
+  top: -80px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: #000;
+  font-weight: 700;
+}
+.skip-link:focus {
+  top: 12px;
+}
+
+/* language menu: real links (hreflang), same look as the former buttons */
+.lang-menu a {
+  display: block;
+  width: 100%;
+  color: var(--text);
+  text-align: start;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.lang-menu a[data-lang='ar'] {
+  font-family: Tajawal, Inter, sans-serif;
+}
+.lang-menu a:hover,
+.lang-menu a[aria-current='true'] {
+  background: var(--yellow-soft);
+}
+.footer-langs {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.footer-langs a:hover,
+.footer a:hover {
+  color: var(--text);
+}
+.footer-langs a[hreflang='ar'] {
+  font-family: Tajawal, Inter, sans-serif;
+}
+
+.btn-dark {
+  background: #000;
+  color: #fff;
+}
+.btn-dark:hover {
+  filter: brightness(1.2);
+}
+.btn[href]:focus-visible,
+.faq-item button:focus-visible,
+.icon-btn:focus-visible,
+.lang-btn:focus-visible,
+.su-x:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 3px;
+}
+
+.darija {
+  color: var(--muted);
+  font-size: 15px;
+  margin: 4px 0 0;
+}
+
+.steps-3,
+.features-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 1100px) {
+  .steps-3,
+  .features-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 800px) {
+  .steps-3,
+  .features-3 {
+    grid-template-columns: 1fr;
+  }
+}
+.section-actions {
+  margin-top: 28px;
+}
+.about p + p {
+  margin-top: -20px;
+}
+.about .section-lead a,
+.faq-item p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.about .section-lead a:hover {
+  color: var(--text);
+}
+html[data-theme='light'] .about .section-lead a {
+  color: #8a5a00;
+}
+.cta-band .btn-dark {
+  flex-shrink: 0;
+}
+@media (max-width: 800px) {
+  .cta-band .btn-dark {
+    width: 100%;
+  }
+}
+html[dir='rtl'] .stats strong {
+  font-family: Tajawal, Syne, sans-serif;
+  letter-spacing: 0;
+}
+html[dir='rtl'] .lead {
+  line-height: 1.7;
+}
+html[dir='rtl'] .phone-head,
+html[dir='rtl'] .mini-card {
+  text-align: start;
+}
+
+/* language suggestion banner (never a redirect) */
+.lang-suggest {
+  position: fixed;
+  inset-inline: 12px;
+  bottom: 12px;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 420px;
+  margin-inline: auto;
+  padding: 12px 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  font-weight: 600;
+}
+.lang-suggest a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.lang-suggest button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+/* store signup dialog */
+.su-dialog {
+  margin: auto;
+  width: min(480px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  overflow: auto;
+}
+.su-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.62);
+  backdrop-filter: blur(4px);
+}
+.su-form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 32px;
+}
+.su-form h2 {
+  font-family: Syne, Inter, sans-serif;
+  font-size: 28px;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  padding-inline-end: 40px;
+}
+html[dir='rtl'] .su-form h2 {
+  font-family: Tajawal, Syne, sans-serif;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+.su-intro {
+  color: var(--muted);
+  font-size: 15px;
+}
+.su-x {
+  position: absolute;
+  inset-block-start: 20px;
+  inset-inline-end: 20px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+.su-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.su-field > label {
+  font-size: 14px;
+  font-weight: 700;
+}
+.su-field input[type='text'],
+.su-field input[type='tel'] {
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--field);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+}
+.su-field input[type='tel'] {
+  text-align: start;
+}
+.su-field input:focus-visible,
+.su-consent input:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 2px;
+}
+.su-field input[aria-invalid='true'] {
+  border-color: var(--err);
+}
+.su-err {
+  color: var(--err);
+  font-size: 13px;
+  font-weight: 600;
+}
+.su-consent label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.su-consent input {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: var(--yellow);
+}
+.su-consent a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.su-hp {
+  position: absolute;
+  inset-inline-start: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.su-note {
+  font-size: 13px;
+  color: var(--muted);
+}
+.su-error {
+  color: var(--err);
+  font-size: 14px;
+  font-weight: 600;
+}
+.su-submit {
+  width: 100%;
+}
+.su-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.su-ok {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.su-ok:focus {
+  outline: none;
+}
+.su-ok h3 {
+  font-family: Syne, Inter, sans-serif;
+  font-size: 24px;
+  letter-spacing: -0.03em;
+}
+html[dir='rtl'] .su-ok h3 {
+  font-family: Tajawal, Syne, sans-serif;
+  letter-spacing: 0;
+}
+.su-ok p {
+  color: var(--muted);
+}
+.su-form.is-done > :not(.su-ok):not(.su-x):not(h2) {
+  display: none;
+}
+.su-form.is-done > h2 {
+  display: none;
+}
+@media (max-width: 480px) {
+  .su-form {
+    padding: 24px 20px;
+  }
+}

@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://autopartout.ma/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://autopartout.ma/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://autopartout.ma/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://autopartout.ma/ar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://autopartout.ma/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autopartout.ma/" />
+  </url>
+  <url>
+    <loc>https://autopartout.ma/ar/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://autopartout.ma/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://autopartout.ma/ar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://autopartout.ma/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autopartout.ma/" />
+  </url>
+  <url>
+    <loc>https://autopartout.ma/en/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://autopartout.ma/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://autopartout.ma/ar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://autopartout.ma/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autopartout.ma/" />
+  </url>
   <url><loc>https://autopartout.ma/mentions-legales/</loc></url>
   <url><loc>https://autopartout.ma/privacy/</loc></url>
   <url><loc>https://autopartout.ma/delete-account/</loc></url>
