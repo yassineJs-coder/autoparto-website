@@ -1799,3 +1799,8 @@ html[dir='rtl'] .appstore-text strong {
     font-size: 17px;
   }
 }
+
+/* hero v2: the store badges are the hero's main action, right under the subtitle */
+.hero .hero-badges {
+  margin: 4px 0 28px;
+}
