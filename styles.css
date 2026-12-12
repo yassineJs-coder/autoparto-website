@@ -1692,3 +1692,32 @@ html[dir='rtl'] .glance h3 {
     gap: 4px 12px;
   }
 }
+
+/* ---------- Google Play badge in the hero (official artwork, hidden while PLAY_STORE_URL is empty) ---------- */
+.play-badge {
+  display: inline-block;
+  margin: 14px 0 6px;
+  line-height: 0;
+  border-radius: 10px;
+}
+.play-badge[hidden] {
+  display: none;
+}
+.play-badge img {
+  display: block;
+  height: 60px;
+  width: auto;
+}
+.play-badge:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
+.su-error a {
+  color: inherit;
+  text-decoration: underline;
+}
+@media (max-width: 480px) {
+  .play-badge img {
+    height: 54px;
+  }
+}

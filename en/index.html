@@ -39,7 +39,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../styles.css?v=15" />
+    <link rel="stylesheet" href="../styles.css?v=16" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -183,6 +183,7 @@
               <a class="btn btn-primary btn-lg js-cta" data-cta="buyer" href="mailto:support@autopartout.ma?subject=Part%20request%20%E2%80%94%20autopartout&amp;body=Hello%20autopartout%2C%20I%E2%80%99m%20looking%20for%20this%20part%3A%20" data-wa-text="Hello autopartout, I’m looking for this part: ">Send my request by email</a>
               <a class="btn btn-ghost btn-lg js-cta" data-cta="store" href="mailto:support@autopartout.ma?subject=Store%20registration%20%E2%80%94%20autopartout&amp;body=Hello%20autopartout%2C%20I%20run%20a%20parts%20store%20and%20would%20like%20to%20sign%20up." aria-haspopup="dialog">Register my store</a>
             </div>
+            <a class="play-badge js-play" hidden target="_blank" rel="noopener noreferrer"><img src="../assets/google-play-badge-en.png" width="564" height="168" alt="Get it on Google Play" /></a>
             
             <div class="stats"><div><strong>Morocco</strong><span class="stat-label">Car-parts marketplace</span></div><div><strong>4</strong><span class="stat-label">Vehicle types</span></div><div><strong>3</strong><span class="stat-label">Languages</span></div></div>
           </div>
@@ -315,7 +316,7 @@
       <span class="footer-langs"><a href="../" hreflang="fr" lang="fr">Français</a> · <a href="../ar/" hreflang="ar" lang="ar">العربية</a> · <a href="./" hreflang="en" lang="en">English</a></span>
     </footer>
 
-    <dialog class="su-dialog" id="signupDialog" aria-labelledby="signupTitle" data-mail-subject="Store registration — autopartout" data-mail-intro="Hello autopartout, I would like to register my store." data-sending="Sending…" data-err="Something went wrong. Please try again or write to support@autopartout.ma." data-mail-label="Send by email" data-lang="en">
+    <dialog class="su-dialog" id="signupDialog" aria-labelledby="signupTitle" data-mail-subject="Store registration — autopartout" data-mail-intro="Hello autopartout, I would like to register my store." data-sending="Sending…" data-err="Something went wrong. Please try again or write to support@autopartout.ma." data-play-label="Get it on Google Play" data-lang="en">
       <form class="su-form" id="signupForm" method="post" novalidate>
         <button class="su-x" type="button" data-close aria-label="Close">×</button>
         <h2 id="signupTitle">Register my store</h2>
@@ -326,7 +327,6 @@
         <div class="su-field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" maxlength="25" autocomplete="tel" placeholder="06 12 34 56 78" required dir="ltr" data-label="Phone" /><span class="su-err" data-for="f-phone" hidden></span></div>
         <div class="su-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
         <div class="su-field su-consent"><label><input id="f-consent" name="consent" type="checkbox" required /> <span>I agree that autopartout may use this information to contact me about registering my store. <a href="../privacy/">Privacy policy</a></span></label><span class="su-err" data-for="f-consent" hidden></span></div>
-        <p class="su-note" data-note hidden>Direct sending is not enabled yet: your email app will open with the details already filled in.</p>
         <p class="su-error" role="alert" data-error hidden></p>
         <button class="btn btn-primary btn-lg su-submit" type="submit">Send</button>
         <div class="su-ok" data-ok hidden tabindex="-1"><h3>Thank you!</h3><p>We have received your store registration request.</p><button class="btn btn-ghost" type="button" data-close>Close</button></div>
@@ -334,6 +334,6 @@
       <script type="application/json" id="signupMsgs">{"req": "This field is required.", "phone": "Invalid phone number.", "consent": "Please accept to continue."}</script>
     </dialog>
 
-    <script src="../script.js?v=15"></script>
+    <script src="../script.js?v=16"></script>
   </body>
 </html>

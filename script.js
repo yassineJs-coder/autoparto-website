@@ -10,10 +10,24 @@ const WHATSAPP_NUMBER = '';
 
 // Store signup form (the "Inscrire mon magasin" dialog).
 // FORM_ENDPOINT: Supabase REST URL of the insert-only `store_signups` table (anon may INSERT, never SELECT).
-// While it is empty the form still opens and validates, then falls back to a pre-filled mailto: to support@autopartout.ma.
+// If it is empty, or the request fails, the form shows the localized error message.
 // FORM_API_KEY: the project's public publishable key (safe to expose), sent as `apikey` + `Authorization: Bearer`.
 const FORM_ENDPOINT = 'https://jwwtpaspzttmpwgleinr.supabase.co/rest/v1/store_signups';
 const FORM_API_KEY = 'sb_publishable_hfhD-yivf_cD8CtnXcqjuA_u3b3ga9G';
+
+// Google Play listing of the autopartout app. The URL is not known yet: leave this empty until it is.
+// While it is empty, the Google Play badge in the hero stays hidden and the form's error shows no Play link.
+// Once it is set (full https://play.google.com/... URL), the badge appears and links there, and a failed
+// form submit offers the same link. Links open the listing in the page language (&hl=fr, &hl=ar or &hl=en).
+const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.autopartout.app';
+
+function playStoreHref() {
+  const url = String(PLAY_STORE_URL || '').trim();
+  if (!url) return '';
+  const lang = document.documentElement.lang;
+  if (!/^https:\/\/play\.google\.com\//.test(url) || !['fr', 'ar', 'en'].includes(lang) || /[?&]hl=/.test(url)) return url;
+  return url + (url.includes('?') ? '&' : '?') + 'hl=' + lang;
+}
 
 const KEYS = { lang: 'autopartout_lang', dismissed: 'autopartout_lang_hint_dismissed' };
 
@@ -178,7 +192,6 @@ document.querySelectorAll('.faq-item button').forEach((button) => {
   const form = document.getElementById('signupForm');
   if (!dialog || !form || typeof dialog.showModal !== 'function') return; // old browsers keep the mailto: link
   const msgs = JSON.parse(document.getElementById('signupMsgs').textContent);
-  const note = form.querySelector('[data-note]');
   const errBox = form.querySelector('[data-error]');
   const ok = form.querySelector('[data-ok]');
   const submit = form.querySelector('.su-submit');
@@ -196,7 +209,6 @@ document.querySelectorAll('.faq-item button').forEach((button) => {
     form.classList.remove('is-done');
     submit.disabled = false;
     submit.textContent = submitLabel;
-    note.hidden = Boolean(endpoint);
   }
   function open(trigger) {
     opener = trigger;
@@ -252,17 +264,28 @@ document.querySelectorAll('.faq-item button').forEach((button) => {
     return !first;
   }
 
-  function mailto(data) {
-    const lines = [dialog.dataset.mailIntro, ''];
-    ['shop_name', 'city', 'contact_name', 'phone'].forEach((name) => {
-      lines.push(`${form.elements[name].dataset.label}: ${data[name]}`);
-    });
-    return `mailto:support@autopartout.ma?subject=${encodeURIComponent(dialog.dataset.mailSubject)}&body=${encodeURIComponent(lines.join('\n'))}`;
-  }
   function done() {
     form.classList.add('is-done');
     ok.hidden = false;
     ok.focus();
+  }
+
+  // Localized error message only; plus the Google Play link when PLAY_STORE_URL is set. No mailto.
+  function showError() {
+    errBox.textContent = dialog.dataset.err;
+    const play = playStoreHref();
+    if (play && dialog.dataset.playLabel) {
+      errBox.append(' ');
+      const link = document.createElement('a');
+      link.href = play;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = dialog.dataset.playLabel;
+      errBox.append(link);
+    }
+    errBox.hidden = false;
+    submit.disabled = false;
+    submit.textContent = submitLabel;
   }
 
   form.addEventListener('submit', async (event) => {
@@ -280,7 +303,7 @@ document.querySelectorAll('.faq-item button').forEach((button) => {
       lang: dialog.dataset.lang,
     };
     if (!endpoint) {
-      window.location.href = mailto(data);
+      showError();
       return;
     }
     submit.disabled = true;
@@ -299,16 +322,23 @@ document.querySelectorAll('.faq-item button').forEach((button) => {
       if (!response.ok) throw new Error(String(response.status));
       done();
     } catch {
-      // Localized error message + the mailto fallback, pre-filled with what the store typed.
-      errBox.textContent = dialog.dataset.err;
-      errBox.append(' ');
-      const mail = document.createElement('a');
-      mail.href = mailto(data);
-      mail.textContent = dialog.dataset.mailLabel || 'E-mail';
-      errBox.append(mail);
-      errBox.hidden = false;
+      showError();
       submit.disabled = false;
       submit.textContent = submitLabel;
+    }
+  });
+})();
+
+/* ---------- Google Play badge in the hero: shown only when PLAY_STORE_URL is set ---------- */
+(function setupPlayBadge() {
+  const url = playStoreHref();
+  document.querySelectorAll('.js-play').forEach((badge) => {
+    if (url) {
+      badge.href = url;
+      badge.hidden = false;
+    } else {
+      badge.removeAttribute('href');
+      badge.hidden = true;
     }
   });
 })();

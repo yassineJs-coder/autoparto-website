@@ -39,7 +39,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../styles.css?v=15" />
+    <link rel="stylesheet" href="../styles.css?v=16" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -183,6 +183,7 @@
               <a class="btn btn-primary btn-lg js-cta" data-cta="buyer" href="mailto:support@autopartout.ma?subject=%D8%B7%D9%84%D8%A8%20%D9%82%D8%B7%D8%B9%D8%A9%20%E2%80%94%20autopartout&amp;body=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20autopartout%D8%8C%20%D8%A3%D8%A8%D8%AD%D8%AB%20%D8%B9%D9%86%20%D9%87%D8%B0%D9%87%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%3A%20" data-wa-text="مرحباً autopartout، أبحث عن هذه القطعة: ">أرسل طلبي بالبريد الإلكتروني</a>
               <a class="btn btn-ghost btn-lg js-cta" data-cta="store" href="mailto:support@autopartout.ma?subject=%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D9%85%D8%AA%D8%AC%D8%B1%20%E2%80%94%20autopartout&amp;body=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20autopartout%D8%8C%20%D9%84%D8%AF%D9%8A%20%D9%85%D8%AA%D8%AC%D8%B1%20%D9%82%D8%B7%D8%B9%20%D8%BA%D9%8A%D8%A7%D8%B1%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84." aria-haspopup="dialog">سجّل متجري</a>
             </div>
+            <a class="play-badge js-play" hidden target="_blank" rel="noopener noreferrer"><img src="../assets/google-play-badge-ar.png" width="564" height="168" alt="احصل عليه من Google Play" /></a>
             
             <div class="stats"><div><strong>المغرب</strong><span class="stat-label">سوق قطع الغيار</span></div><div><strong>4</strong><span class="stat-label">أنواع المركبات</span></div><div><strong>3</strong><span class="stat-label">لغات</span></div></div>
           </div>
@@ -315,7 +316,7 @@
       <span class="footer-langs"><a href="../" hreflang="fr" lang="fr">Français</a> · <a href="./" hreflang="ar" lang="ar">العربية</a> · <a href="../en/" hreflang="en" lang="en">English</a></span>
     </footer>
 
-    <dialog class="su-dialog" id="signupDialog" aria-labelledby="signupTitle" data-mail-subject="تسجيل متجر — autopartout" data-mail-intro="مرحباً autopartout، أرغب في تسجيل متجري." data-sending="جارٍ الإرسال…" data-err="حدث خطأ. أعد المحاولة أو راسلنا على support@autopartout.ma." data-mail-label="الإرسال بالبريد الإلكتروني" data-lang="ar">
+    <dialog class="su-dialog" id="signupDialog" aria-labelledby="signupTitle" data-mail-subject="تسجيل متجر — autopartout" data-mail-intro="مرحباً autopartout، أرغب في تسجيل متجري." data-sending="جارٍ الإرسال…" data-err="حدث خطأ. أعد المحاولة أو راسلنا على support@autopartout.ma." data-play-label="احصل عليه من Google Play" data-lang="ar">
       <form class="su-form" id="signupForm" method="post" novalidate>
         <button class="su-x" type="button" data-close aria-label="إغلاق">×</button>
         <h2 id="signupTitle">سجّل متجري</h2>
@@ -326,7 +327,6 @@
         <div class="su-field"><label for="f-phone">الهاتف</label><input id="f-phone" name="phone" type="tel" inputmode="tel" maxlength="25" autocomplete="tel" placeholder="06 12 34 56 78" required dir="ltr" data-label="الهاتف" /><span class="su-err" data-for="f-phone" hidden></span></div>
         <div class="su-hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
         <div class="su-field su-consent"><label><input id="f-consent" name="consent" type="checkbox" required /> <span>أوافق على أن تستخدم autopartout هذه المعلومات للتواصل معي بخصوص تسجيل متجري. <a href="../privacy/">سياسة الخصوصية</a></span></label><span class="su-err" data-for="f-consent" hidden></span></div>
-        <p class="su-note" data-note hidden>الإرسال المباشر غير مفعّل بعد: سيُفتح تطبيق البريد الإلكتروني ومعه المعلومات التي أدخلتها.</p>
         <p class="su-error" role="alert" data-error hidden></p>
         <button class="btn btn-primary btn-lg su-submit" type="submit">إرسال</button>
         <div class="su-ok" data-ok hidden tabindex="-1"><h3>شكراً!</h3><p>وصلنا طلب تسجيل متجرك.</p><button class="btn btn-ghost" type="button" data-close>إغلاق</button></div>
@@ -334,6 +334,6 @@
       <script type="application/json" id="signupMsgs">{"req": "هذا الحقل مطلوب.", "phone": "رقم الهاتف غير صالح.", "consent": "يرجى الموافقة للمتابعة."}</script>
     </dialog>
 
-    <script src="../script.js?v=15"></script>
+    <script src="../script.js?v=16"></script>
   </body>
 </html>
