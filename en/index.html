@@ -39,7 +39,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../styles.css?v=13" />
+    <link rel="stylesheet" href="../styles.css?v=15" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -148,7 +148,7 @@
 }
     </script>
   
-    <script>try{var t=localStorage.getItem('autopartout_theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+    <script>try{var t=localStorage.getItem('autopartout_theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
   </head>
   <body>
     <a class="skip-link" href="#top">Skip to content</a>
@@ -233,7 +233,7 @@
           <p class="eyebrow">The flow</p>
           <h2>How it works</h2>
           <p class="section-lead">Three steps, from your request to the right part.</p>
-          <div class="steps steps-3"><article class="step"><div class="step-num">01</div><h3>Post your request</h3><p>Enter your vehicle and the part you need. Add a photo if you have one.</p></article><article class="step"><div class="step-num">02</div><h3>Get offers from stores</h3><p>Stores that have the part reply with their offer: price and condition.</p></article><article class="step"><div class="step-num">03</div><h3>Choose the best one</h3><p>Compare the offers you receive, then accept the one that suits you.</p></article></div>
+          <div class="steps steps-3"><article class="step"><span class="step-ghost" aria-hidden="true">01</span><div class="step-num">01</div><h3>Post your request</h3><p>Enter your vehicle and the part you need. Add a photo if you have one.</p></article><article class="step"><span class="step-ghost" aria-hidden="true">02</span><div class="step-num">02</div><h3>Get offers from stores</h3><p>Stores that have the part reply with their offer: price and condition.</p></article><article class="step"><span class="step-ghost" aria-hidden="true">03</span><div class="step-num">03</div><h3>Choose the best one</h3><p>Compare the offers you receive, then accept the one that suits you.</p></article></div>
         </div>
       </section>
 
@@ -243,6 +243,20 @@
           <h2>Parts for cars, trucks, motorcycles and e-scooters</h2>
           <p class="section-lead">The vehicle types you find in the app.</p>
           <div class="vehicles"><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><h3>Car</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><h3>Truck</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><h3>Motorcycle</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><h3>E-scooter</h3></article></div>
+        </div>
+      </section>
+
+      <section class="section why" id="why">
+        <div class="wrap why-grid">
+          <div>
+            <p class="eyebrow">Why autopartout</p>
+            <h2>The simple way to find a part</h2>
+            <ul class="why-list"><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>One request</h3><p>Describe the part and your vehicle once, with photos if you have them.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Offers come to you</h3><p>Stores that have the part reply with their offer.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Offers you can compare</h3><p>Each offer shows the price and the condition of the part. You compare, then choose.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>New, used or rare</h3><p>You ask for a new, used or rare part the same way.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Car, truck, motorcycle, e-scooter</h3><p>Requests cover these four vehicle types.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Pay the store directly</h3><p>You pay for the part directly at the store, outside the app.</p></div></li></ul>
+          </div>
+          <aside class="glance">
+            <h3>autopartout at a glance</h3>
+            <dl><div class="glance-row"><dt>Coverage</dt><dd>Morocco</dd></div><div class="glance-row"><dt>Request</dt><dd>With photos</dd></div><div class="glance-row"><dt>Offers</dt><dd>Price and part condition</dd></div><div class="glance-row"><dt>Paying for the part</dt><dd>Directly to the store</dd></div><div class="glance-row"><dt>Vehicles</dt><dd>Car · Truck · Motorcycle · E-scooter</dd></div><div class="glance-row"><dt>Languages</dt><dd>Français · العربية · English</dd></div></dl>
+          </aside>
         </div>
       </section>
 
@@ -320,6 +334,6 @@
       <script type="application/json" id="signupMsgs">{"req": "This field is required.", "phone": "Invalid phone number.", "consent": "Please accept to continue."}</script>
     </dialog>
 
-    <script src="../script.js?v=14"></script>
+    <script src="../script.js?v=15"></script>
   </body>
 </html>

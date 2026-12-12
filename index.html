@@ -39,7 +39,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=13" />
+    <link rel="stylesheet" href="./styles.css?v=15" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -148,7 +148,7 @@
 }
     </script>
   
-    <script>try{var t=localStorage.getItem('autopartout_theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+    <script>try{var t=localStorage.getItem('autopartout_theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
   </head>
   <body>
     <a class="skip-link" href="#top">Aller au contenu</a>
@@ -233,7 +233,7 @@
           <p class="eyebrow">Le fonctionnement</p>
           <h2>Comment ça marche</h2>
           <p class="section-lead">Trois étapes, de votre demande à la bonne pièce.</p>
-          <div class="steps steps-3"><article class="step"><div class="step-num">01</div><h3>Publiez votre demande</h3><p>Indiquez votre véhicule et la pièce recherchée. Ajoutez une photo si vous en avez une.</p></article><article class="step"><div class="step-num">02</div><h3>Recevez les offres des magasins</h3><p>Les magasins qui ont la pièce vous répondent avec leur offre : prix et état de la pièce.</p></article><article class="step"><div class="step-num">03</div><h3>Choisissez la meilleure</h3><p>Comparez les offres reçues, puis acceptez celle qui vous convient.</p></article></div>
+          <div class="steps steps-3"><article class="step"><span class="step-ghost" aria-hidden="true">01</span><div class="step-num">01</div><h3>Publiez votre demande</h3><p>Indiquez votre véhicule et la pièce recherchée. Ajoutez une photo si vous en avez une.</p></article><article class="step"><span class="step-ghost" aria-hidden="true">02</span><div class="step-num">02</div><h3>Recevez les offres des magasins</h3><p>Les magasins qui ont la pièce vous répondent avec leur offre : prix et état de la pièce.</p></article><article class="step"><span class="step-ghost" aria-hidden="true">03</span><div class="step-num">03</div><h3>Choisissez la meilleure</h3><p>Comparez les offres reçues, puis acceptez celle qui vous convient.</p></article></div>
         </div>
       </section>
 
@@ -243,6 +243,20 @@
           <h2>Pièces auto pour voiture, camion, moto et trottinette électrique</h2>
           <p class="section-lead">Les types de véhicules que vous retrouvez dans l'application.</p>
           <div class="vehicles"><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><h3>Voiture</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><h3>Camion</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><h3>Moto</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><h3>Trottinette électrique</h3></article></div>
+        </div>
+      </section>
+
+      <section class="section why" id="why">
+        <div class="wrap why-grid">
+          <div>
+            <p class="eyebrow">Pourquoi autopartout</p>
+            <h2>La façon simple de trouver une pièce</h2>
+            <ul class="why-list"><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Une seule demande</h3><p>Vous décrivez la pièce et votre véhicule une fois, avec des photos si vous en avez.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Les offres viennent à vous</h3><p>Les magasins qui ont la pièce vous répondent avec leur offre.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Des offres à comparer</h3><p>Chaque offre indique le prix et l’état de la pièce. Vous comparez, puis vous choisissez.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Neuf, occasion ou rare</h3><p>Vous demandez une pièce neuve, d’occasion ou rare de la même façon.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Voiture, camion, moto, trottinette</h3><p>Les demandes couvrent ces quatre types de véhicules.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Un paiement direct au magasin</h3><p>Vous payez la pièce directement au magasin, en dehors de l’application.</p></div></li></ul>
+          </div>
+          <aside class="glance">
+            <h3>autopartout en bref</h3>
+            <dl><div class="glance-row"><dt>Couverture</dt><dd>Maroc</dd></div><div class="glance-row"><dt>Demande</dt><dd>Avec photos</dd></div><div class="glance-row"><dt>Offres</dt><dd>Prix et état de la pièce</dd></div><div class="glance-row"><dt>Paiement de la pièce</dt><dd>Directement au magasin</dd></div><div class="glance-row"><dt>Véhicules</dt><dd>Voiture · Camion · Moto · Trottinette</dd></div><div class="glance-row"><dt>Langues</dt><dd>Français · العربية · English</dd></div></dl>
+          </aside>
         </div>
       </section>
 
@@ -320,6 +334,6 @@
       <script type="application/json" id="signupMsgs">{"req": "Ce champ est obligatoire.", "phone": "Numéro de téléphone invalide.", "consent": "Merci d’accepter pour continuer."}</script>
     </dialog>
 
-    <script src="./script.js?v=14"></script>
+    <script src="./script.js?v=15"></script>
   </body>
 </html>

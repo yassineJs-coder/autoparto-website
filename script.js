@@ -32,7 +32,15 @@ function write(key, value) {
   }
 }
 
-/* ---------- theme (dark by default; the choice is remembered; an inline snippet in <head> applies it before paint) ---------- */
+/* ---------- theme (system setting by default; a choice made with the toggle is remembered;
+   an inline snippet in <head> applies it before paint) ---------- */
+(function followSystemTheme() {
+  const system = matchMedia('(prefers-color-scheme: light)');
+  system.addEventListener('change', () => {
+    const saved = read('autopartout_theme');
+    if (saved !== 'light' && saved !== 'dark') document.documentElement.dataset.theme = system.matches ? 'light' : 'dark';
+  });
+})();
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
   write('autopartout_theme', theme);
