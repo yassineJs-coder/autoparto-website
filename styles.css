@@ -1849,3 +1849,34 @@ html[dir='rtl'] .appstore-text strong {
 html[dir='rtl'] .su-listbox [role='option'][aria-selected='true'] {
   box-shadow: inset -3px 0 0 var(--yellow);
 }
+
+/* Footer social links (Instagram, TikTok) */
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.footer .social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--icon);
+  background: transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.footer .social-link:hover {
+  color: var(--text);
+  border-color: var(--icon);
+}
+.footer .social-link:focus-visible {
+  outline: 2px solid var(--accent-text, var(--yellow));
+  outline-offset: 3px;
+  color: var(--text);
+}
+.social-link svg {
+  display: block;
+}
