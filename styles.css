@@ -1949,3 +1949,50 @@ html[dir='rtl'] .su-listbox [role='option'][aria-selected='true'] {
   outline: 2px solid var(--accent-text, var(--yellow));
   outline-offset: 3px;
 }
+
+/* Changelog: single app version card */
+.cl-version {
+  font-family: Syne, Inter, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--accent-text, var(--yellow));
+  margin: 0 0 2px;
+}
+html[dir='rtl'] .cl-version {
+  font-family: Tajawal, Inter, sans-serif;
+  letter-spacing: 0;
+}
+.legal .cl-changes {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.legal .cl-changes li {
+  position: relative;
+  padding-inline-start: 22px;
+  margin: 0;
+  color: var(--muted);
+}
+.legal .cl-changes li + li {
+  margin-top: 8px;
+}
+.cl-changes li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 4px;
+  top: 0.62em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--icon);
+}
+.legal .cl-play {
+  display: inline-block;
+  margin-top: 22px;
+}
+.cl-play img {
+  display: block;
+  height: 56px;
+  width: auto;
+}
