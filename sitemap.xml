@@ -25,6 +25,27 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://autopartout.ma/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://autopartout.ma/" />
   </url>
+  <url>
+    <loc>https://autopartout.ma/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://autopartout.ma/changelog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://autopartout.ma/ar/changelog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://autopartout.ma/en/changelog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autopartout.ma/changelog/" />
+  </url>
+  <url>
+    <loc>https://autopartout.ma/ar/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://autopartout.ma/changelog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://autopartout.ma/ar/changelog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://autopartout.ma/en/changelog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autopartout.ma/changelog/" />
+  </url>
+  <url>
+    <loc>https://autopartout.ma/en/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://autopartout.ma/changelog/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://autopartout.ma/ar/changelog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://autopartout.ma/en/changelog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autopartout.ma/changelog/" />
+  </url>
   <url><loc>https://autopartout.ma/mentions-legales/</loc></url>
   <url><loc>https://autopartout.ma/privacy/</loc></url>
   <url><loc>https://autopartout.ma/delete-account/</loc></url>

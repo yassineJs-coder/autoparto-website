@@ -1880,3 +1880,72 @@ html[dir='rtl'] .su-listbox [role='option'][aria-selected='true'] {
 .social-link svg {
   display: block;
 }
+
+/* Changelog pages */
+.changelog .cl-crumb {
+  font-size: 15px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+.changelog .cl-crumb a {
+  color: var(--muted);
+  text-decoration: underline;
+}
+.changelog .cl-crumb a:hover {
+  color: var(--text);
+}
+.changelog .cl-lead {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+.cl-list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+}
+.legal .cl-list {
+  margin-left: 0;
+  margin-right: 0;
+}
+.cl-entry {
+  position: relative;
+  padding: 22px 0 26px;
+  border-top: 1px solid var(--border);
+}
+.legal .cl-entry + .cl-entry {
+  margin-top: 0;
+}
+.cl-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+.cl-meta time {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.cl-tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+}
+.legal .cl-entry h2 {
+  margin: 4px 0 8px;
+  color: var(--text);
+}
+.legal .cl-entry p {
+  margin: 0;
+}
+.changelog a:focus-visible,
+.changelog .lang-btn:focus-visible {
+  outline: 2px solid var(--accent-text, var(--yellow));
+  outline-offset: 3px;
+}
