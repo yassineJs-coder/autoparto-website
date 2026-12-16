@@ -1996,3 +1996,111 @@ html[dir='rtl'] .cl-version {
   height: 56px;
   width: auto;
 }
+
+/* "Pour les magasins": two phone mockups + icon rows (mockup of 16 Dec 2026) */
+.store-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+}
+.store-visual {
+  display: flex;
+  justify-content: center;
+}
+.store-visual img {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+}
+html[data-theme='dark'] .store-visual img {
+  filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.55));
+}
+html[data-theme='light'] .store-visual img {
+  filter: drop-shadow(0 22px 40px rgba(70, 50, 10, 0.16));
+}
+.store-copy h2 {
+  max-width: 12em;
+}
+.store-list {
+  list-style: none;
+  margin: 36px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 26px;
+}
+.store-row {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.store-ico {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--check-bg);
+  color: var(--accent-text);
+}
+.store-row h3 {
+  margin: 2px 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+}
+.store-row p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.5;
+}
+.store-sec .section-actions {
+  margin-top: 40px;
+}
+.store-sec .btn {
+  gap: 12px;
+  padding: 0 28px;
+  border-radius: 14px;
+}
+html[dir='rtl'] .store-arrow {
+  transform: scaleX(-1);
+}
+@media (max-width: 960px) {
+  .store-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+  .store-visual img {
+    max-width: 440px;
+  }
+}
+@media (max-width: 560px) {
+  .store-visual img {
+    max-width: 340px;
+  }
+  .store-list {
+    margin-top: 28px;
+    gap: 22px;
+  }
+  .store-row {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 14px;
+  }
+  .store-ico {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+  }
+  .store-row h3 {
+    font-size: 18px;
+  }
+  .store-row p {
+    font-size: 16px;
+  }
+  .store-sec .section-actions .btn {
+    width: 100%;
+  }
+}
