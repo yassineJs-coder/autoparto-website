@@ -39,7 +39,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../styles.css?v=23" />
+    <link rel="stylesheet" href="../styles.css?v=24" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -161,6 +161,7 @@
         <a class="brand" href="#top"><img class="brand-logo brand-logo-dark" src="../assets/logo-dark.png" width="480" height="149" alt="autopartout" /><img class="brand-logo brand-logo-light" src="../assets/logo-light.png" width="480" height="149" alt="autopartout" /></a>
         <nav class="nav-links" aria-label="How it works"><a href="#how">How it works</a><a href="#magasin">For stores</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
         <div class="nav-actions">
+          <a class="btn btn-primary nav-cta js-play" hidden target="_blank" rel="noopener noreferrer">Download</a>
           <div class="lang">
             <button class="lang-btn" id="langToggle" type="button" aria-label="Language" aria-haspopup="true" aria-expanded="false">EN</button>
             <div class="lang-menu" id="langMenu"><a href="../" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="../ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></div>
@@ -186,8 +187,9 @@
             <div class="store-badges hero-badges">
               <a class="play-badge js-play" hidden target="_blank" rel="noopener noreferrer"><img src="../assets/google-play-badge-en.png" width="564" height="168" alt="Get it on Google Play" /></a>
               <span class="appstore-badge" role="link" aria-disabled="true" aria-label="Coming soon on the App Store"><svg class="apple-logo" width="22" height="26" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="appstore-text"><small>Coming soon on</small><strong dir="auto">the App Store</strong></span></span>
+              <div class="qr-badge"><img src="../assets/qr-google-play.svg" width="78" height="78" alt="" /><span><strong>Scan to install</strong><small dir="ltr">Android · Google Play</small></span></div>
             </div>
-            <div class="stats"><div><strong>Morocco</strong><span class="stat-label">Car-parts marketplace</span></div><div><strong>4</strong><span class="stat-label">Vehicle types</span></div><div><strong>3</strong><span class="stat-label">Languages</span></div></div>
+            <div class="stats"><div><strong>1 request</strong><span class="stat-label">Offers from several stores</span></div><div><strong>Price + condition</strong><span class="stat-label">In every offer</span></div><div><strong>At the store</strong><span class="stat-label">Where you pay for the part</span></div></div>
           </div>
           <div class="phones" aria-hidden="true">
             <div class="phone phone-a">
@@ -218,9 +220,9 @@
             <div class="phone phone-b">
               <div class="phone-screen">
                 <div class="phone-status"><span class="notch"></span></div>
-                <div class="phone-head"><span class="back-dot"></span><span>New request</span><span class="head-spacer"></span></div>
+                <div class="phone-head"><span class="back-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span><span>New request</span><span class="head-spacer"></span></div>
                 <div class="grid-2">
-                  <div class="cat on"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><span>Car</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><span>Truck</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><span>Motorcycle</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><span>E-scooter</span></div>
+                  <div class="cat on"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><span>Car</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><span>Truck</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><span>Motorcycle</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><span>E-scooter</span></div><div class="mock-chips"><span>New</span><span class="on">Used</span><span>Rare</span></div>
                 </div>
                 <div class="continue">Continue</div>
               </div>
@@ -229,7 +231,7 @@
         </div>
       </section>
 
-      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Photos on the request</span><span>Chat on the offer</span><span>Dual confirmation</span><span>Car · Truck · Moto · E-scooter</span><span>Part paid outside the app</span><span>Photos on the request</span><span>Chat on the offer</span><span>Dual confirmation</span><span>Car · Truck · Moto · E-scooter</span><span>Part paid outside the app</span><span>Photos on the request</span><span>Chat on the offer</span><span>Dual confirmation</span><span>Car · Truck · Moto · E-scooter</span><span>Part paid outside the app</span><span>Photos on the request</span><span>Chat on the offer</span><span>Dual confirmation</span><span>Car · Truck · Moto · E-scooter</span><span>Part paid outside the app</span></div></div>
+      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Photos on the request</span><span>Chat on the offer</span><span>Dual confirmation</span><span>Car · Truck · Moto · E-scooter</span><span>Pay the store directly</span><span>Photos on the request</span><span>Chat on the offer</span><span>Dual confirmation</span><span>Car · Truck · Moto · E-scooter</span><span>Pay the store directly</span><span>Photos on the request</span><span>Chat on the offer</span><span>Dual confirmation</span><span>Car · Truck · Moto · E-scooter</span><span>Pay the store directly</span><span>Photos on the request</span><span>Chat on the offer</span><span>Dual confirmation</span><span>Car · Truck · Moto · E-scooter</span><span>Pay the store directly</span></div></div>
 
       <section class="section" id="how">
         <div class="wrap">
@@ -240,25 +242,18 @@
         </div>
       </section>
 
-      <section class="section" id="vehicles">
-        <div class="wrap">
-          <p class="eyebrow">Vehicles</p>
-          <h2>Parts for cars, trucks, motorcycles and e-scooters</h2>
-          <p class="section-lead">The vehicle types you find in the app.</p>
-          <div class="vehicles"><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><h3>Car</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><h3>Truck</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><h3>Motorcycle</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><h3>E-scooter</h3></article></div>
-        </div>
-      </section>
 
       <section class="section why" id="why">
         <div class="wrap why-grid">
           <div>
             <p class="eyebrow">Why autopartout</p>
             <h2>The simple way to find a part</h2>
-            <ul class="why-list"><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>One request</h3><p>Describe the part and your vehicle once, with photos if you have them.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Offers come to you</h3><p>Stores that have the part reply with their offer.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Offers you can compare</h3><p>Each offer shows the price and the condition of the part. You compare, then choose.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>New, used or rare</h3><p>You ask for a new, used or rare part the same way.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Car, truck, motorcycle, e-scooter</h3><p>Requests cover these four vehicle types.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Pay the store directly</h3><p>You pay for the part directly at the store, outside the app.</p></div></li></ul>
+            <ul class="why-list"><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>One request</h3><p>Describe the part and your vehicle once, with photos if you have them.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Offers come to you</h3><p>Stores that have the part reply with their offer.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Offers you can compare</h3><p>Each offer shows the price and the condition of the part. You compare, then choose.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>New, used or rare</h3><p>You ask for a new, used or rare part the same way.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>Car, truck, motorcycle, e-scooter</h3><p>Requests cover these four vehicle types.</p></div></li></ul>
           </div>
-          <aside class="glance">
-            <h3>autopartout at a glance</h3>
-            <dl><div class="glance-row"><dt>Coverage</dt><dd>Morocco</dd></div><div class="glance-row"><dt>Request</dt><dd>With photos</dd></div><div class="glance-row"><dt>Offers</dt><dd>Price and part condition</dd></div><div class="glance-row"><dt>Paying for the part</dt><dd>Directly to the store</dd></div><div class="glance-row"><dt>Vehicles</dt><dd>Car · Truck · Motorcycle · E-scooter</dd></div><div class="glance-row"><dt>Languages</dt><dd>Français · العربية · English</dd></div></dl>
+          <aside class="glance pay-card">
+            <h3>Paying, simply</h3>
+            <ol class="pay-steps"><li>You accept the offer that suits you.</li><li>You pay for the part directly with the store.</li><li>You confirm receipt, the store confirms payment.</li></ol>
+            <p class="pay-note">autopartout never takes the price of the part.</p>
           </aside>
         </div>
       </section>
@@ -283,7 +278,7 @@
           <p class="eyebrow">The product</p>
           <h2>Everything you need. Nothing extra.</h2>
           <p class="section-lead">Built for how parts actually move in Morocco: photos, chat and a clear confirmation.</p>
-          <div class="features"><article class="feature"><h3>Photos on the request</h3><p>Stores see the part before they reply.</p></article><article class="feature"><h3>Chat on the offer</h3><p>Messages stay attached to the offer, not in a general inbox.</p></article><article class="feature"><h3>Notifications</h3><p>New offer, acceptance, receipt and payment.</p></article><article class="feature"><h3>English, French, Arabic</h3><p>The app follows the language you pick.</p></article><article class="feature"><h3>A clear history</h3><p>Ongoing exchanges stay apart; finished ones go to the history.</p></article><article class="feature"><h3>Dual confirmation</h3><p>The buyer confirms receipt, the store confirms payment.</p></article></div>
+          <div class="features"><article class="feature"><h3>Photos on the request</h3><p>Stores see the part before they reply.</p></article><article class="feature"><h3>Chat on the offer</h3><p>Messages stay attached to the offer, not in a general inbox.</p></article><article class="feature"><h3>Notifications</h3><p>New offer, acceptance, receipt and payment.</p></article><article class="feature"><h3>English, French, Arabic</h3><p>The app follows the language you pick.</p></article><article class="feature"><h3>A clear history</h3><p>Ongoing exchanges stay apart; finished ones go to the history.</p></article><article class="feature"><h3>Store reviews</h3><p>Every offer shows the store’s rating and number of reviews.</p></article></div>
         </div>
       </section>
 
@@ -345,6 +340,6 @@
       <script type="application/json" id="signupMsgs">{"req": "This field is required.", "phone": "Invalid phone number.", "consent": "Please accept to continue."}</script>
     </dialog>
 
-    <script src="../script.js?v=23"></script>
+    <script src="../script.js?v=24"></script>
   </body>
 </html>

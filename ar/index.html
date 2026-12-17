@@ -39,7 +39,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Tajawal:wght@400;500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../styles.css?v=23" />
+    <link rel="stylesheet" href="../styles.css?v=24" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -161,6 +161,7 @@
         <a class="brand" href="#top"><img class="brand-logo brand-logo-dark" src="../assets/logo-dark.png" width="480" height="149" alt="autopartout" /><img class="brand-logo brand-logo-light" src="../assets/logo-light.png" width="480" height="149" alt="autopartout" /></a>
         <nav class="nav-links" aria-label="كيف يعمل"><a href="#how">كيف يعمل</a><a href="#magasin">للمتاجر</a><a href="#features">المزايا</a><a href="#faq">الأسئلة الشائعة</a></nav>
         <div class="nav-actions">
+          <a class="btn btn-primary nav-cta js-play" hidden target="_blank" rel="noopener noreferrer">تحميل</a>
           <div class="lang">
             <button class="lang-btn" id="langToggle" type="button" aria-label="اللغة" aria-haspopup="true" aria-expanded="false">AR</button>
             <div class="lang-menu" id="langMenu"><a href="../" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="./" hreflang="ar" lang="ar" data-lang="ar" aria-current="true">العربية</a><a href="../en/" hreflang="en" lang="en" data-lang="en">English</a></div>
@@ -186,8 +187,9 @@
             <div class="store-badges hero-badges">
               <a class="play-badge js-play" hidden target="_blank" rel="noopener noreferrer"><img src="../assets/google-play-badge-ar.png" width="564" height="168" alt="احصل عليه من Google Play" /></a>
               <span class="appstore-badge" role="link" aria-disabled="true" aria-label="قريباً على App Store"><svg class="apple-logo" width="22" height="26" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="appstore-text"><small>قريباً على</small><strong dir="auto">App Store</strong></span></span>
+              <div class="qr-badge"><img src="../assets/qr-google-play.svg" width="78" height="78" alt="" /><span><strong>امسح للتثبيت</strong><small dir="ltr">Android · Google Play</small></span></div>
             </div>
-            <div class="stats"><div><strong>المغرب</strong><span class="stat-label">سوق قطع الغيار</span></div><div><strong>4</strong><span class="stat-label">أنواع المركبات</span></div><div><strong>3</strong><span class="stat-label">لغات</span></div></div>
+            <div class="stats"><div><strong>طلب واحد</strong><span class="stat-label">عروض من عدة متاجر</span></div><div><strong>السعر + الحالة</strong><span class="stat-label">في كل عرض</span></div><div><strong>في المتجر</strong><span class="stat-label">دفع ثمن القطعة</span></div></div>
           </div>
           <div class="phones" aria-hidden="true">
             <div class="phone phone-a">
@@ -218,9 +220,9 @@
             <div class="phone phone-b">
               <div class="phone-screen">
                 <div class="phone-status"><span class="notch"></span></div>
-                <div class="phone-head"><span class="back-dot"></span><span>طلب جديد</span><span class="head-spacer"></span></div>
+                <div class="phone-head"><span class="back-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span><span>طلب جديد</span><span class="head-spacer"></span></div>
                 <div class="grid-2">
-                  <div class="cat on"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><span>سيارة</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><span>شاحنة</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><span>دراجة نارية</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><span>سكوتر كهربائي</span></div>
+                  <div class="cat on"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><span>سيارة</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><span>شاحنة</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><span>دراجة نارية</span></div><div class="cat"><div class="icon-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><span>سكوتر كهربائي</span></div><div class="mock-chips"><span>جديدة</span><span class="on">مستعملة</span><span>نادرة</span></div>
                 </div>
                 <div class="continue">متابعة</div>
               </div>
@@ -229,7 +231,7 @@
         </div>
       </section>
 
-      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>صور على الطلب</span><span>محادثة على العرض</span><span>تأكيد من الطرفين</span><span>سيارة · شاحنة · دراجة · سكوتر</span><span>الدفع خارج التطبيق</span><span>صور على الطلب</span><span>محادثة على العرض</span><span>تأكيد من الطرفين</span><span>سيارة · شاحنة · دراجة · سكوتر</span><span>الدفع خارج التطبيق</span><span>صور على الطلب</span><span>محادثة على العرض</span><span>تأكيد من الطرفين</span><span>سيارة · شاحنة · دراجة · سكوتر</span><span>الدفع خارج التطبيق</span><span>صور على الطلب</span><span>محادثة على العرض</span><span>تأكيد من الطرفين</span><span>سيارة · شاحنة · دراجة · سكوتر</span><span>الدفع خارج التطبيق</span></div></div>
+      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>صور على الطلب</span><span>محادثة على العرض</span><span>تأكيد من الطرفين</span><span>سيارة · شاحنة · دراجة · سكوتر</span><span>دفع مباشر للمتجر</span><span>صور على الطلب</span><span>محادثة على العرض</span><span>تأكيد من الطرفين</span><span>سيارة · شاحنة · دراجة · سكوتر</span><span>دفع مباشر للمتجر</span><span>صور على الطلب</span><span>محادثة على العرض</span><span>تأكيد من الطرفين</span><span>سيارة · شاحنة · دراجة · سكوتر</span><span>دفع مباشر للمتجر</span><span>صور على الطلب</span><span>محادثة على العرض</span><span>تأكيد من الطرفين</span><span>سيارة · شاحنة · دراجة · سكوتر</span><span>دفع مباشر للمتجر</span></div></div>
 
       <section class="section" id="how">
         <div class="wrap">
@@ -240,25 +242,18 @@
         </div>
       </section>
 
-      <section class="section" id="vehicles">
-        <div class="wrap">
-          <p class="eyebrow">المركبات</p>
-          <h2>قطع غيار للسيارات والشاحنات والدراجات النارية والسكوتر الكهربائي</h2>
-          <p class="section-lead">أنواع المركبات الموجودة في التطبيق.</p>
-          <div class="vehicles"><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14M7 17l1.5-8h7L17 17M8 9l1-4h6l1 4"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div><h3>سيارة</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="13" height="9" rx="1"/><path d="M16 12h4l1 5h-5"/><circle cx="7.5" cy="17" r="2"/><circle cx="17.5" cy="17" r="2"/></svg></div><h3>شاحنة</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17h8l4-8H11"/></svg></div><h3>دراجة نارية</h3></article><article class="vehicle"><div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3v10M7 17h10"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg></div><h3>سكوتر كهربائي</h3></article></div>
-        </div>
-      </section>
 
       <section class="section why" id="why">
         <div class="wrap why-grid">
           <div>
             <p class="eyebrow">لماذا autopartout</p>
             <h2>الطريقة البسيطة للعثور على قطعة</h2>
-            <ul class="why-list"><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>طلب واحد</h3><p>صِف القطعة ومركبتك مرة واحدة، مع صور إن وُجدت.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>العروض تأتيك</h3><p>تردّ عليك المتاجر التي تتوفر لديها القطعة بعرضها.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>عروض للمقارنة</h3><p>يوضح كل عرض السعر وحالة القطعة. تقارن ثم تختار.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>جديدة أو مستعملة أو نادرة</h3><p>تطلب القطعة الجديدة أو المستعملة أو النادرة بالطريقة نفسها.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>سيارة، شاحنة، دراجة، سكوتر</h3><p>تشمل الطلبات هذه الأنواع الأربعة من المركبات.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>دفع مباشر للمتجر</h3><p>تدفع ثمن القطعة مباشرة للمتجر، خارج التطبيق.</p></div></li></ul>
+            <ul class="why-list"><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>طلب واحد</h3><p>صِف القطعة ومركبتك مرة واحدة، مع صور إن وُجدت.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>العروض تأتيك</h3><p>تردّ عليك المتاجر التي تتوفر لديها القطعة بعرضها.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>عروض للمقارنة</h3><p>يوضح كل عرض السعر وحالة القطعة. تقارن ثم تختار.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>جديدة أو مستعملة أو نادرة</h3><p>تطلب القطعة الجديدة أو المستعملة أو النادرة بالطريقة نفسها.</p></div></li><li><svg class="why-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3>سيارة، شاحنة، دراجة، سكوتر</h3><p>تشمل الطلبات هذه الأنواع الأربعة من المركبات.</p></div></li></ul>
           </div>
-          <aside class="glance">
-            <h3>autopartout باختصار</h3>
-            <dl><div class="glance-row"><dt>التغطية</dt><dd>المغرب</dd></div><div class="glance-row"><dt>الطلب</dt><dd>مع صور</dd></div><div class="glance-row"><dt>العروض</dt><dd>السعر وحالة القطعة</dd></div><div class="glance-row"><dt>دفع ثمن القطعة</dt><dd>مباشرة للمتجر</dd></div><div class="glance-row"><dt>المركبات</dt><dd>سيارة · شاحنة · دراجة · سكوتر</dd></div><div class="glance-row"><dt>اللغات</dt><dd>Français · العربية · English</dd></div></dl>
+          <aside class="glance pay-card">
+            <h3>الدفع ببساطة</h3>
+            <ol class="pay-steps"><li>تقبل العرض الذي يناسبك.</li><li>تدفع ثمن القطعة مباشرة للمتجر.</li><li>تؤكد الاستلام، ويؤكد المتجر الدفع.</li></ol>
+            <p class="pay-note">autopartout لا يقبض ثمن القطعة.</p>
           </aside>
         </div>
       </section>
@@ -283,7 +278,7 @@
           <p class="eyebrow">المنتج</p>
           <h2>ما تحتاجه. بلا زيادة.</h2>
           <p class="section-lead">مصمَّم لحركة القطع في المغرب: صور، محادثة، وتأكيد واضح.</p>
-          <div class="features"><article class="feature"><h3>صور على الطلب</h3><p>ترى المتاجر القطعة قبل أن تردّ.</p></article><article class="feature"><h3>محادثة على العرض</h3><p>تبقى الرسائل مرتبطة بالعرض، لا في صندوق عام.</p></article><article class="feature"><h3>إشعارات</h3><p>عرض جديد، قبول، استلام، ودفع.</p></article><article class="feature"><h3>الفرنسية والعربية والإنجليزية</h3><p>يتبع التطبيق اللغة التي تختارها.</p></article><article class="feature"><h3>سجل مرتب</h3><p>تبقى المعاملات الجارية منفصلة، وتنتقل المنتهية إلى السجل.</p></article><article class="feature"><h3>تأكيد من الطرفين</h3><p>يؤكد المشتري الاستلام، ويؤكد المتجر الدفع.</p></article></div>
+          <div class="features"><article class="feature"><h3>صور على الطلب</h3><p>ترى المتاجر القطعة قبل أن تردّ.</p></article><article class="feature"><h3>محادثة على العرض</h3><p>تبقى الرسائل مرتبطة بالعرض، لا في صندوق عام.</p></article><article class="feature"><h3>إشعارات</h3><p>عرض جديد، قبول، استلام، ودفع.</p></article><article class="feature"><h3>الفرنسية والعربية والإنجليزية</h3><p>يتبع التطبيق اللغة التي تختارها.</p></article><article class="feature"><h3>سجل مرتب</h3><p>تبقى المعاملات الجارية منفصلة، وتنتقل المنتهية إلى السجل.</p></article><article class="feature"><h3>تقييمات المتاجر</h3><p>يعرض كل عرض تقييم المتجر وعدد المراجعات.</p></article></div>
         </div>
       </section>
 
@@ -345,6 +340,6 @@
       <script type="application/json" id="signupMsgs">{"req": "هذا الحقل مطلوب.", "phone": "رقم الهاتف غير صالح.", "consent": "يرجى الموافقة للمتابعة."}</script>
     </dialog>
 
-    <script src="../script.js?v=23"></script>
+    <script src="../script.js?v=24"></script>
   </body>
 </html>
