@@ -2272,3 +2272,15 @@ html[dir='rtl'] .back-arrow svg {
     row-gap: 4px;
   }
 }
+
+/* Desktop hero: pin the phones to the top of the row instead of centering them,
+   and the text column too, so the web-font swap in the left column (which changes its height) doesn't move them (CLS). */
+@media (min-width: 1101px) {
+  .hero-grid {
+    align-items: start;
+  }
+  .hero-grid .phones {
+    align-self: start;
+    margin-top: 44px;
+  }
+}
