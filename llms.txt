@@ -1,6 +1,6 @@
-# autopartout
+# AutoPartout
 
-> autopartout est une marketplace marocaine de pièces auto. L'acheteur publie une demande (type de véhicule, pièce, photos) ; les magasins répondent avec une offre (prix, état de la pièce). Pièces neuves, d'occasion ou rares pour voiture, camion, moto et trottinette électrique. La pièce est payée directement au magasin, en dehors de l'application ; l'acheteur et le magasin confirment ensuite dans l'application. Langues de l'application : français, arabe, anglais.
+> AutoPartout est une marketplace marocaine de pièces auto. L'acheteur publie une demande (type de véhicule, pièce, photos) ; les magasins répondent avec une offre (prix, état de la pièce). Pièces neuves, d'occasion ou rares pour voiture, camion, moto et trottinette électrique. La pièce est payée directement au magasin, en dehors de l'application ; l'acheteur et le magasin confirment ensuite dans l'application. Langues de l'application : français, arabe, anglais.
 
 ## Pages
 - [Accueil (français)](https://autopartout.ma/): présentation, fonctionnement, FAQ
