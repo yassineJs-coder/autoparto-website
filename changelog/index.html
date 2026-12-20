@@ -3,6 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ijMFYPOgXu+52f5iv/GKy5KZY8791d0dTN/lmQC8phg='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://jwwtpaspzttmpwgleinr.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Nouveautés | AutoPartout</title>
     <meta name="description" content="Les nouveautés de l'application AutoPartout pour Android." />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -25,10 +27,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" id="gfonts" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" media="print" />
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" /></noscript>
     <link rel="stylesheet" href="../styles.css?v=26" />
-    <script>try{var t=localStorage.getItem('autopartout_theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
+    <script>try{var t=localStorage.getItem('autopartout_theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}var f=document.getElementById('gfonts');if(f){var on=function(){f.media='all'};f.sheet?on():f.addEventListener('load',on)}</script>
   </head>
   <body>
     <a class="skip-link" href="#main">Aller au contenu</a>
@@ -37,7 +39,7 @@
         <a class="brand" href="../"><img class="brand-logo brand-logo-dark" src="../assets/logo-dark.png" width="258" height="80" alt="AutoPartout" /><img class="brand-logo brand-logo-light" src="../assets/logo-light.png" width="258" height="80" alt="AutoPartout" /></a>
         <div class="nav-actions">
           <div class="lang">
-            <button class="lang-btn" id="langToggle" type="button" aria-label="Langue" aria-haspopup="true" aria-expanded="false">FR</button>
+            <button class="lang-btn" id="langToggle" type="button" aria-label="Langue (FR)" aria-haspopup="true" aria-expanded="false">FR</button>
             <div class="lang-menu" id="langMenu"><a href="./" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a><a href="../ar/changelog/" hreflang="ar" lang="ar" data-lang="ar">العربية</a><a href="../en/changelog/" hreflang="en" lang="en" data-lang="en">English</a></div>
           </div>
           <button class="icon-btn" id="themeToggle" type="button" aria-label="Theme">
@@ -80,7 +82,7 @@
       <span class="footer-social" role="group" aria-label="Réseaux sociaux"><a class="social-link" href="https://www.instagram.com/autopartout_ma/" target="_blank" rel="noopener" aria-label="AutoPartout sur Instagram" title="AutoPartout sur Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.25-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg></a><a class="social-link" href="https://www.tiktok.com/@autopartout_ma" target="_blank" rel="noopener" aria-label="AutoPartout sur TikTok" title="AutoPartout sur TikTok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.6 2h-3.2v13.1a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.1 6.1 0 1 0 5.2 6V8.7a7.6 7.6 0 0 0 4.4 1.4V6.9a4.5 4.5 0 0 1-4.4-4.9z"/></svg></a></span>
       <span class="footer-langs"><a href="./" hreflang="fr" lang="fr">Français</a> · <a href="../ar/changelog/" hreflang="ar" lang="ar">العربية</a> · <a href="../en/changelog/" hreflang="en" lang="en">English</a></span>
     </footer>
-    <script src="../theme.js?v=1"></script>
+    <script src="../theme.js?v=2"></script>
     <script src="../changelog.js?v=1"></script>
   </body>
 </html>
