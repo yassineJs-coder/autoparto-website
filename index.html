@@ -3,6 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ijMFYPOgXu+52f5iv/GKy5KZY8791d0dTN/lmQC8phg='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://jwwtpaspzttmpwgleinr.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Pièces auto au Maroc : neuves, d'occasion | AutoPartout</title>
     <meta name="description" content="Publiez votre demande de pièce auto et recevez les offres de magasins au Maroc. Pièces neuves, d'occasion ou rares pour voiture, camion, moto et trottinette." />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -36,7 +38,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" id="gfonts" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" media="print" />
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" /></noscript>
     <link rel="stylesheet" href="./styles.css?v=26" />
     <script type="application/ld+json">
@@ -151,7 +153,7 @@
 }
     </script>
   
-    <script>try{var t=localStorage.getItem('autopartout_theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
+    <script>try{var t=localStorage.getItem('autopartout_theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}var f=document.getElementById('gfonts');if(f){var on=function(){f.media='all'};f.sheet?on():f.addEventListener('load',on)}</script>
   </head>
   <body>
     <a class="skip-link" href="#top">Aller au contenu</a>
@@ -162,7 +164,7 @@
         <div class="nav-actions">
           <a class="btn btn-primary nav-cta js-play" hidden target="_blank" rel="noopener noreferrer">Télécharger</a>
           <div class="lang">
-            <button class="lang-btn" id="langToggle" type="button" aria-label="Langue" aria-haspopup="true" aria-expanded="false">FR</button>
+            <button class="lang-btn" id="langToggle" type="button" aria-label="Langue (FR)" aria-haspopup="true" aria-expanded="false">FR</button>
             <div class="lang-menu" id="langMenu"><a href="./" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a><a href="ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a><a href="en/" hreflang="en" lang="en" data-lang="en">English</a></div>
           </div>
           <button class="icon-btn" id="themeToggle" type="button" aria-label="Theme">
@@ -185,7 +187,7 @@
             <p class="lead">Publiez votre demande de pièce, les magasins vous envoient leurs offres.</p>
             <div class="store-badges hero-badges">
               <a class="play-badge js-play" hidden target="_blank" rel="noopener noreferrer"><img src="./assets/google-play-badge-fr.png" width="404" height="120" alt="Disponible sur Google Play" /></a>
-              <span class="appstore-badge" role="link" aria-disabled="true" aria-label="Bientôt sur l&#x27;App Store"><svg class="apple-logo" width="22" height="26" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="appstore-text"><small>Bientôt sur</small><strong dir="auto">l'App Store</strong></span></span>
+              <span class="appstore-badge" role="link" aria-disabled="true"><svg class="apple-logo" width="22" height="26" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="appstore-text"><small>Bientôt sur</small> <strong dir="auto">l'App Store</strong></span></span>
               <div class="qr-badge"><img src="./assets/qr-google-play.svg" width="78" height="78" alt="" /><span><strong>Scannez pour installer</strong><small dir="ltr">Android · Google Play</small></span></div>
             </div>
             <div class="stats"><div><strong>1 demande</strong><span class="stat-label">Plusieurs offres de magasins</span></div><div><strong>Prix + état</strong><span class="stat-label">Dans chaque offre</span></div><div><strong>Au magasin</strong><span class="stat-label">Paiement de la pièce</span></div></div>
@@ -306,7 +308,7 @@
             </div>
             <div class="store-badges band-badges">
               <a class="play-badge js-play" hidden target="_blank" rel="noopener noreferrer"><img src="./assets/google-play-badge-fr.png" width="404" height="120" alt="Disponible sur Google Play" /></a>
-              <span class="appstore-badge" role="link" aria-disabled="true" aria-label="Bientôt sur l&#x27;App Store"><svg class="apple-logo" width="22" height="26" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="appstore-text"><small>Bientôt sur</small><strong dir="auto">l'App Store</strong></span></span>
+              <span class="appstore-badge" role="link" aria-disabled="true"><svg class="apple-logo" width="22" height="26" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="appstore-text"><small>Bientôt sur</small> <strong dir="auto">l'App Store</strong></span></span>
             </div>
           </div>
         </div>
