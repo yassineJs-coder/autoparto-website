@@ -5,7 +5,7 @@
 
 // WhatsApp number in international format, digits only (e.g. "212600000000").
 // Reserved for later: nothing on the page uses it yet. The buyer actions are the Google Play badge
-// and the "coming soon" App Store badge.
+// and the App Store badge.
 const WHATSAPP_NUMBER = '';
 
 // Store signup form (the "Inscrire mon magasin" dialog).

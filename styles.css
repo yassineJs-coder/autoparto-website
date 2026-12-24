@@ -1722,7 +1722,7 @@ html[dir='rtl'] .glance h3 {
   }
 }
 
-/* ---------- store badges: Google Play (link) + App Store "coming soon" (not a link) ---------- */
+/* ---------- store badges: Google Play (link) + App Store (link) ---------- */
 .store-badges {
   display: flex;
   flex-wrap: wrap;
@@ -1745,10 +1745,16 @@ html[dir='rtl'] .glance h3 {
   background: #000;
   color: #fff;
   border: 1px solid rgba(255, 255, 255, 0.28);
-  opacity: 0.55;
-  cursor: not-allowed;
-  user-select: none;
+  text-decoration: none;
   line-height: 1.1;
+  transition: opacity 0.15s ease;
+}
+.appstore-badge:hover {
+  opacity: 0.85;
+}
+.appstore-badge:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
 }
 .appstore-badge .apple-logo {
   flex-shrink: 0;
